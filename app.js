@@ -1,0 +1,13 @@
+{const $=(q,e=document)=>e.querySelector(q),$$=(q,e=document)=>[...e.querySelectorAll(q)],esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),m=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});
+let S={bag:[],off:false};try{S=JSON.parse(localStorage.getItem('anointed'))||S}catch{}
+const save=()=>{try{localStorage.setItem('anointed',JSON.stringify(S))}catch{}draw()};
+const draw=()=>{$('#n').textContent=S.bag.reduce((a,b)=>a+b.q,0);const t=S.bag.reduce((a,b)=>a+b.p*b.q,0),c=S.off?Math.round(t*10)/100:0;
+$('#bag').innerHTML=S.bag.length?S.bag.map((b,i)=>`<div class="row"><img src="${esc(b.i)}" alt=""><div>${esc(b.t)}<br><button class="x" data-by="-1" data-i="${i}" aria-label="One fewer">−</button> ${b.q} <button class="x" data-by="1" data-i="${i}" aria-label="One more">+</button></div><span>${m(b.p*b.q)}</span></div>`).join('')+(S.off?`<div class="sum"><span>Welcome, 10% off</span><span>−${m(c)}</span></div>`:'')+`<div class="sum"><b>Subtotal</b><b>${m(t-c)}</b></div><p>Shipping and tax come next.</p><button class="k go" id="pay">Try the test checkout</button>`:'<p>Your bag is empty.</p>'};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.id==='open'){draw();$('dialog').showModal()}if(b.id==='shut')$('dialog').close();
+if(b.dataset.by){const x=S.bag[b.dataset.i];x.q=Math.min(x.q+ +b.dataset.by,x.max);S.bag=S.bag.filter(y=>y.q>0);save()}
+if(b.dataset.add){const x=JSON.parse(b.dataset.add),h=S.bag.find(y=>y.h===x.h);if(h)h.q=Math.min(h.q+1,h.max);else S.bag.push({...x,q:1});save();if(!$('dialog').open)$('dialog').showModal()}
+if(b.id==='pay'){const g=S.bag.some(x=>x.k==='goods'),a=S.bag.some(x=>x.k!=='goods'||x.t.includes('Audio'));S.bag=[];save();$('#bag').innerHTML='<h3>Test order placed</h3><p>No card was charged. On the live site:</p><ul><li>Stripe takes the payment and emails a receipt.</li>'+(a?'<li>The buyer gets her audio access by email.</li>':'')+(g?'<li>You get an email with what to pack and where to send it.</li><li>Your stock count goes down.</li>':'')+'</ul>'}});
+$('dialog').addEventListener('click',e=>{if(e.target===$('dialog'))$('dialog').close()});
+$$('form.demo').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.reset();const w=f.dataset.w;if(w){S.off=true;save()}f.nextElementSibling.textContent=(w?'Your 10% off is on. Open your bag to see it. ':'The form works. ')+'This is a test, so nothing was sent or saved.'}));
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)$$('video').forEach(v=>{v.removeAttribute('autoplay');v.pause()});draw()}
