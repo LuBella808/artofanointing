@@ -10,4 +10,10 @@ if(b.dataset.add){const x=JSON.parse(b.dataset.add),h=S.bag.find(y=>y.h===x.h);i
 if(b.id==='pay'){const g=S.bag.some(x=>x.k==='goods'),a=S.bag.some(x=>x.k!=='goods'||x.t.includes('Audio'));S.bag=[];save();$('#bag').innerHTML='<h3>Test order placed</h3><p>No card was charged. On the live site:</p><ul><li>Stripe takes the payment and emails a receipt.</li>'+(a?'<li>The buyer gets her audio access by email.</li>':'')+(g?'<li>You get an email with what to pack and where to send it.</li><li>Your stock count goes down.</li>':'')+'</ul>'}});
 $('dialog').addEventListener('click',e=>{if(e.target===$('dialog'))$('dialog').close()});
 $$('form.demo').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.reset();const w=f.dataset.w;if(w){S.off=true;save()}f.nextElementSibling.textContent=(w?'Your 10% off is on. Open your bag to see it. ':'The form works. ')+'This is a test, so nothing was sent or saved.'}));
-if(matchMedia('(prefers-reduced-motion:reduce)').matches)$$('video').forEach(v=>{v.removeAttribute('autoplay');v.pause()});draw()}
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(still)$$('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause()});
+// Card and course videos load only when they are close, at a smaller size on phones
+if(!still){const io=new IntersectionObserver(a=>a.forEach(({target:v,isIntersecting:on})=>{if(on){if(!v.src)v.src=innerWidth<800?v.dataset.sd:v.dataset.hd;v.play().catch(()=>{})}else v.pause()}),{rootMargin:'200px'});$$('video[data-hd]').forEach(v=>io.observe(v))}
+// Desktop: each photo condenses as the next card slides over it
+const cards=$$('.cards .panel');if(cards.length&&!still){let q=0;const run=()=>{q=0;cards.forEach((c,i)=>{const n=cards[i+1];c.style.setProperty('--p',n&&innerWidth>=900?Math.max(0,Math.min(1,1-(n.getBoundingClientRect().top-84)/(c.offsetHeight+26))).toFixed(3):0)})};const ask=()=>{q=q||requestAnimationFrame(run)};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);run()}
+draw()}
