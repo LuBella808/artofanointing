@@ -153,7 +153,9 @@
     /* Labels and buttons match the Anointed Rituals shop */
     .font-mono { font-weight: 500; letter-spacing: 0.06em !important; }
     a.font-mono.rounded-full { font-size: 13.5px; }
-</style>
+  @media (prefers-reduced-motion: no-preference){.quiz-arrow svg{animation:quizArrow 2.6s ease-in-out infinite}}
+    @keyframes quizArrow{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+  </style>
 </head>
 <body class="bg-ivory text-ink font-sans">
 
@@ -697,18 +699,21 @@
           Scripture gives us four women whose lives still speak: Sarah, Rebekah, Rachel, Leah. Each one carried a different kind of strength, a different way of loving, a different path through hardship into purpose.
         </p>
         <p class="font-serif italic" style="color:rgba(255,255,255,0.90); font-size:clamp(19px, 2vw, 22px);">One of them is like you...</p>
+        <a href="#the-quiz" aria-label="Scroll down to the quiz" class="quiz-arrow" style="display:inline-block; padding:12px 24px 0; color:#7ecfda;">
+          <svg width="20" height="84" viewBox="0 0 20 84" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;"><path d="M10 1V82M2 73l8 9 8-9"/></svg>
+        </a>
       </div>
     </div>
 
     <!-- Banner -->
-    <header style="position:relative; min-height:max(700px, 100vh); display:flex; align-items:center; justify-content:center; padding:64px 20px; overflow:hidden; font-family:Trirong, sans-serif;">
+    <header id="the-quiz" style="position:relative; min-height:max(700px, 100vh); display:flex; align-items:center; justify-content:center; padding:64px 20px; overflow:hidden; font-family:Trirong, sans-serif;">
       <img src="Matriarchetype_Quiz-banner-all-of-them-centered_.jpg" alt="" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center center;">
       <div style="position:absolute; inset:0; background:radial-gradient(ellipse 46% 42% at 50% 50%, rgba(255,248,236,0.72), rgba(255,248,236,0) 100%);"></div>
       <div style="position:relative; display:flex; flex-direction:column; align-items:center; gap:18px; text-align:center; max-width:640px; width:100%;">
         <img src="Matriarchetype-title_.png" alt="Matriarchetype" style="width:100%; max-width:520px; height:auto; display:block;">
         <div style="font-weight:800; font-size:clamp(18px, 2.6vw, 26px); letter-spacing:0.6em; padding-left:0.6em; color:#1d1a16;">THE QUIZ</div>
         <p style="margin:0; font-family:Trirong, serif; font-style:italic; font-size:clamp(20px, 2.4vw, 26px); line-height:1.35; color:#2d2410;">Unveil Your Matriarchal Essence<br>&amp; with Anointed Self-Care</p>
-        <a href="https://artofanointing.com/matriarchetype-quiz" style="margin-top:6px; display:inline-block; background:#1f4f55; color:#fff; text-decoration:none; font-weight:600; font-size:14px; padding:13px 28px; border-radius:999px; box-shadow:0 6px 20px rgba(20,50,55,0.25); transition:background 0.25s ease, box-shadow 0.25s ease;" onmouseover="this.style.backgroundImage='url(gold-button.jpg)';this.style.backgroundSize='cover';this.style.backgroundPosition='center';this.style.color='#2C1F0E';this.style.boxShadow='0 6px 24px rgba(201,168,76,0.35)';" onmouseout="this.style.backgroundImage='none';this.style.background='#1f4f55';this.style.color='#fff';this.style.boxShadow='0 6px 20px rgba(20,50,55,0.25)';">Take the 2-Minute Quiz Now</a>
+        <a href="https://artofanointing.com/matriarchetype-quiz" style="margin-top:6px; display:inline-block; background:#1f4f55; color:#fff; text-decoration:none; font-family:Trirong,Georgia,serif; font-weight:500; text-transform:uppercase; letter-spacing:0.04em; font-size:13.5px; padding:13px 28px; border-radius:999px; box-shadow:0 6px 20px rgba(20,50,55,0.25); transition:background 0.25s ease, box-shadow 0.25s ease;" onmouseover="this.style.backgroundImage='url(gold-button.jpg)';this.style.backgroundSize='cover';this.style.backgroundPosition='center';this.style.color='#2C1F0E';this.style.boxShadow='0 6px 24px rgba(201,168,76,0.35)';" onmouseout="this.style.backgroundImage='none';this.style.background='#1f4f55';this.style.color='#fff';this.style.boxShadow='0 6px 20px rgba(20,50,55,0.25)';">Take the 2-Minute Quiz Now</a>
       </div>
     </header>
   </section>
