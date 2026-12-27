@@ -7,7 +7,7 @@
   <meta name="description" content="Remembering the light God placed within you. Holy oils, daily rituals, and the ancient practice of meeting God in your body." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Trirong:ital,wght@0,400;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Trirong:ital,wght@0,400;1,400&family=Montserrat:wght@600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -151,6 +151,11 @@
     h1.font-serif, h2.font-serif, h3.font-serif { letter-spacing: -0.02em; line-height: 1.14; }
     h1.font-serif { font-size: clamp(33px, 4.6vw, 62px); }
     h2.font-serif { font-size: clamp(27px, 3.1vw, 41px); }
+
+    /* Buttons: same style as the Matriarchetype quiz. Gold on dark, teal on light. */
+    a.font-mono.rounded-full { font-family: Montserrat, sans-serif; font-weight: 600; font-size: 14px; line-height: 1.4; letter-spacing: 0; text-transform: none; }
+    a.btn-teal.font-mono.rounded-full { background: #1f4f55; color: #fff; box-shadow: 0 6px 20px rgba(20,50,55,0.25); transition: background 0.2s; }
+    a.btn-teal.font-mono.rounded-full:hover { background: #153a3f; }
 </style>
 </head>
 <body class="bg-ivory text-ink font-sans">
@@ -448,7 +453,7 @@
           <p class="font-serif italic text-gold-pale text-xl md:text-2xl leading-relaxed">For the soul that is ready to remember.</p>
         </div>
         <a href="/waitlist"
-          class="inline-block mt-8 font-mono text-xs tracking-widest uppercase text-ivory border border-white/40 rounded-full px-7 py-3 hover:border-gold-pale hover:text-gold-pale transition-all">
+          class="btn-gold-foil inline-block mt-8 font-mono rounded-full px-8 py-3">
           Be the First to Know
         </a>
       </div>
@@ -478,7 +483,7 @@
         </div>
         <a href="https://anointedrituals.com/pages/podcast" target="_blank" rel="noopener noreferrer"
           class="inline-block font-mono text-xs tracking-widest uppercase text-ivory border border-white/50 rounded-full px-8 py-3 hover:border-gold hover:text-gold transition-all">
-          Listen — Free
+          Listen Free
         </a>
       </div>
     </div>
@@ -501,7 +506,7 @@
             "Feeling good isn't a luxury. It's how you show up for your life."
           </p>
           <a href="https://artofanointing.com/feel-good"
-            class="btn-gold-foil inline-block font-mono text-xs tracking-widest uppercase rounded-full px-8 py-3 font-medium">
+            class="btn-teal inline-block font-mono text-xs tracking-widest uppercase rounded-full px-8 py-3 font-medium">
             Discover My Wellness Ritual
           </a>
         </div>
