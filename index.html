@@ -7,7 +7,7 @@
   <meta name="description" content="Remembering the light God placed within you. Holy oils, daily rituals, and the ancient practice of meeting God in your body." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Trirong:ital,wght@0,400;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -27,7 +27,7 @@
             dawn:       '#FFF3DC',
           },
           fontFamily: {
-            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            serif: ['Trirong', 'Georgia', 'serif'],
             sans:  ['"Inter"', 'system-ui', 'sans-serif'],
             mono:  ['"JetBrains Mono"', 'monospace'],
           },
@@ -146,7 +146,12 @@
       -webkit-text-fill-color: transparent;
       animation: shimmer 6s linear infinite;
     }
-  </style>
+  
+    /* Trirong runs wider than Instrument Serif, so headlines are slightly smaller and tighter */
+    h1.font-serif, h2.font-serif, h3.font-serif { letter-spacing: -0.02em; line-height: 1.14; }
+    h1.font-serif { font-size: clamp(33px, 4.6vw, 62px); }
+    h2.font-serif { font-size: clamp(27px, 3.1vw, 41px); }
+</style>
 </head>
 <body class="bg-ivory text-ink font-sans">
 
