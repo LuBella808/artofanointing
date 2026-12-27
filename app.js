@@ -17,3 +17,5 @@ $$('.slides').forEach(s=>{const a=$$('.slide',s),d=$$('.dots button:not(.pause)'
 draw()}
 
 {const h=document.querySelector('header');if(document.body.classList.contains('over')){const size=()=>document.body.style.setProperty('--hh',h.offsetHeight+'px'),f=()=>h.classList.toggle('solid',scrollY>90);size();f();addEventListener('resize',size);addEventListener('load',size);addEventListener('scroll',f,{passive:true})}}
+
+document.querySelectorAll('form.note').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const[n,m,b]=[...f.querySelectorAll('input,textarea')].map(x=>x.value);location.href='mailto:lucinda@hellolucinda.com?subject='+encodeURIComponent('A note to the studio from '+n)+'&body='+encodeURIComponent(b+'\n\n'+n+'\n'+m);f.nextElementSibling.textContent='Your email app should open with your note ready to send.'}));
