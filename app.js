@@ -19,3 +19,16 @@ draw()}
 {const h=document.querySelector('header');if(document.body.classList.contains('over')){const size=()=>document.body.style.setProperty('--hh',h.offsetHeight+'px'),f=()=>h.classList.toggle('solid',scrollY>90);size();f();addEventListener('resize',size);addEventListener('load',size);addEventListener('scroll',f,{passive:true})}}
 
 document.querySelectorAll('form.note').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const[n,m,b]=[...f.querySelectorAll('input,textarea')].map(x=>x.value);location.href='mailto:lucinda@hellolucinda.com?subject='+encodeURIComponent('A note to the studio from '+n)+'&body='+encodeURIComponent(b+'\n\n'+n+'\n'+m);f.nextElementSibling.textContent='Your email app should open with your note ready to send.'}));
+
+/* community popup: 30 seconds into a visit, or halfway down a page after 12 seconds. Rests 30 days after a no, stays away after a yes. */
+{const p=document.getElementById('pop'),k=document.querySelector('.quote .kf');if(p&&k){const home=k.parentNode,ls=(a,b)=>{try{return b===undefined?localStorage.getItem(a):localStorage.setItem(a,b)}catch{}},now=Date.now(),force=/[?&]popup/.test(location.search);
+let t0=now;try{t0=+sessionStorage.getItem('lra-t')||now;sessionStorage.setItem('lra-t',t0)}catch{}
+const label=s=>{k.dataset.label=s;k.querySelectorAll('.kartra_optin_submit_btn_text,.kf-back button').forEach(b=>b.textContent=s)};
+const rest=d=>ls('lra-pop',Date.now()+d*864e5);let done=false;
+const show=()=>{if(done||document.querySelector('dialog[open]')||document.hidden||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;done=true;label('Join Now');p.querySelector('.slot').append(k);p.showModal();requestAnimationFrame(()=>requestAnimationFrame(()=>p.classList.add('in')))};
+const hide=()=>{p.classList.remove('in');setTimeout(()=>p.close(),350)};
+p.addEventListener('close',()=>{p.classList.remove('in');label('Subscribe');home.append(k);if(!(+ls('lra-pop')>Date.now()+90*864e5))rest(30)});
+p.addEventListener('cancel',e=>{e.preventDefault();hide()});
+p.addEventListener('click',e=>{if(e.target===p||e.target.closest('.px,.no'))hide()});
+document.addEventListener('submit',e=>{if(e.target.closest('.kf'))rest(3650)},true);
+if(force)setTimeout(show,2500);else if(!(+ls('lra-pop')>now)){const tick=setInterval(()=>{if(done)return clearInterval(tick);const s=(Date.now()-t0)/1e3,h=document.documentElement;if(s>30||(s>12&&scrollY>(h.scrollHeight-innerHeight)*.5))show()},1000)}}}
