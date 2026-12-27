@@ -1,6 +1,6 @@
 // The Anointed Self-Care Method page
 module.exports=({img,F,by,add,clip,VC})=>{
-const join=t=>`<form method="post" action="/api/checkout" class="buy"><button class="k">${t}</button><p class="wait" role="status" hidden>Checkout is taking a moment. Please try again.</p></form>`;
+const join=t=>add(by('anointed-self-care-method'),t,'k');
 const mod=[['Module 1: BEGIN, The Anointed Way','<p>Discover why anointing is consecration, not self-improvement. Learn the Five Sacred Movements that will carry you through every day. Understand how your nervous system is part of your spiritual life, not separate from it. <em>You’ll begin to learn the ancient art of anointing with oils (optional Holy Anointing Trinity available for those who want the full sensory experience).</em></p>','anointed_image_1.jpg'],
 ['Module 2: BLESSING, Morning Grounding Practice','<p>Receive your complete morning practice for grounding and belonging. Learn to arrive in your body before the day demands anything. Anoint with Blessing oil for steadiness that lasts.</p>','week_6.png'],
 ['Module 3: NECTAR, Midday Nourishment Practice','<p>Interrupt depletion with divine replenishment. Create your midday practice for warmth and receiving. Discover why receptivity is holy (not like we have often been taught: selfish).</p>','week_4.png'],
