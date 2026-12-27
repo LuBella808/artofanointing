@@ -36,7 +36,7 @@
   },
   {
    "source": "/products/guardian-of-little-souls-shirt-oversized-mom-tee-spiritual-motherhood-t-shirt-minimalist-mama-gift-trendy-streetwear-for-moms",
-   "destination": "/products/guardian-oversized-tee",
+   "destination": "/collections/t-shirts",
    "permanent": false
   },
   {
@@ -66,7 +66,7 @@
   },
   {
    "source": "/products/im-covered-in-prayer-shirt-christian-faith-t-shirt-retro-spiritual-tee-inspirational-bible-verse-shirt-gift-for-women-of-faith",
-   "destination": "/products/covered-in-prayer-tee",
+   "destination": "/collections/t-shirts",
    "permanent": false
   },
   {
