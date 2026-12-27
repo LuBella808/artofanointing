@@ -15,3 +15,5 @@ $$('form.demo').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 $$('.slides').forEach(s=>{const a=$$('.slide',s),d=$$('.dots button:not(.pause)',s),p=$('.pause',s);if(a.length<2)return;let i=0;const go=n=>{i=n%a.length;a.forEach((x,j)=>{x.classList.toggle('on',j===i);x.inert=j!==i});d.forEach((x,j)=>x.setAttribute('aria-current',j===i))};d.forEach((x,j)=>x.onclick=()=>go(j));if(still)p.classList.add('off');go(0);setInterval(()=>{if(!p.classList.contains('off')&&!s.matches(':hover,:focus-within'))go(i+1)},6000)});
 draw()}
+
+{const h=document.querySelector('header');if(document.body.classList.contains('over')){const size=()=>document.body.style.setProperty('--hh',h.offsetHeight+'px'),f=()=>h.classList.toggle('solid',scrollY>90);size();f();addEventListener('resize',size);addEventListener('load',size);addEventListener('scroll',f,{passive:true})}}
