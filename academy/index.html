@@ -6,9 +6,7 @@
   <title>Anointed Artist Academy · Lucinda Rae</title>
   <meta name="description" content="Formation and certification for those called to guide others through sacred creativity, embodied prayer, and the ancient practice of anointing." />
   <base href="/academy/" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/fonts/anointed.css">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -30,9 +28,9 @@
             cream:      '#FDFAF4',
           },
           fontFamily: {
-            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            serif: ['Trirong', 'Georgia', 'serif'],
             sans:  ['"Inter"', 'system-ui', 'sans-serif'],
-            mono:  ['"JetBrains Mono"', 'monospace'],
+            mono:  ['Trirong', 'Georgia', 'serif'],
           },
         }
       }
@@ -129,7 +127,15 @@
       to   { opacity:1; transform:translateY(0); }
     }
     nav { animation: navIn 0.7s 0.2s both; }
-  </style>
+  
+    h1.font-serif, h2.font-serif, h3.font-serif { letter-spacing: -0.02em; line-height: 1.14; }
+    h1.font-serif { font-size: clamp(33px, 4.6vw, 62px); }
+    h2.font-serif { font-size: clamp(27px, 3.1vw, 41px); }
+
+    /* Labels and buttons match the Anointed Rituals shop */
+    .font-mono { font-weight: 500; letter-spacing: 0.06em !important; }
+    a.font-mono.rounded-full { font-size: 13.5px; }
+</style>
 </head>
 <body class="bg-ink text-cream font-sans">
 
