@@ -31,7 +31,7 @@ header nav .mega{position:static}.drop{position:absolute;left:0;right:0;top:100%
 /* Sizes measured from the live Shopify theme */
 .btn,button{font-weight:400;font-size:14px;min-height:44px;padding:12px 18px;border-width:1px;border-radius:8px}.eye{font-size:14px}
 .test{font-size:12px;padding:4px 12px}.bar{font-size:14.7px;line-height:1.2;border-bottom-width:1px}.bar span{padding:12px 25px 13px}
-header{border-bottom-width:1px}header .w{padding-block:9px}header .w>a img{width:100px}nav{font-size:13px;font-weight:400;gap:30px}
+header{border-bottom-width:1px}header .w{padding-block:9px}header>.w>a img{width:100px}nav{font-size:13px;font-weight:400;gap:30px}
 .icons{justify-self:end;display:flex;margin-right:-9px}.icons button{position:relative;border:0;background:none;color:#000;width:42px;padding:0;display:grid;place-items:center}.icons button:hover{color:var(--teal);background:none}header svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;display:block}#n{position:absolute;top:3px;right:0;min-width:18px;height:18px;border-radius:9px;background:var(--teal);color:#fff;font:600 11px/18px Inter,sans-serif;text-align:center;letter-spacing:0}[hidden]{display:none!important}
 .hero{min-height:650px}.hero .w{padding-block:60px;gap:0}.hero h1{font-size:50px;line-height:1.2}.hero p{font-size:21px;line-height:1.28;max-width:none}.hero .btn{margin-top:26px}.hero.low{min-height:min(54vh,460px)}.hero.mid .w{gap:10px}
 .cards .panel h2{font-size:clamp(44px,min(4.37vw,7vh),63px);line-height:1.25}
@@ -42,3 +42,7 @@ nav,.btn,button{font-weight:500}nav,.btn,button{letter-spacing:.02em}.btn,button
 .hero .w{margin-block:auto 0}.hero.mid .w{margin-block:auto}.hero::after{background:linear-gradient(#0001 45%,#0007)}
 @media(min-width:900px){.cards .panel .t{padding:28px clamp(28px,3.4vw,52px)!important}.cards .panel h2{font-size:clamp(38px,min(4.37vw,6.4vh),63px)}}
 .hero .eye{font-size:14px;line-height:1.4}
+
+/* Menus: photo squares under Home, short list under Products */
+header .drop .w{grid-template-columns:repeat(5,1fr);gap:clamp(14px,1.6vw,30px);padding:48px clamp(20px,1.6vw,30px) 50px}nav .tile{position:relative;padding:0;aspect-ratio:1;overflow:hidden;color:#fff;white-space:normal;text-transform:none;letter-spacing:0}nav .tile:hover{color:#fff}header .tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.tile:hover img{transform:scale(1.04)}.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,#0008)}.tile span{position:absolute;z-index:1;left:clamp(16px,1.6vw,30px);right:16px;bottom:clamp(18px,1.9vw,36px);font:400 clamp(19px,1.37vw,26px)/1.2 var(--h)}
+nav ul{border:0;left:-15px;min-width:190px;padding:8px 17px 12px;font-size:14px}nav ul a{padding:10px 0}nav>a,nav>div>a{position:relative}nav>a::after,nav>div>a::after{content:"";position:absolute;left:50%;bottom:5px;width:3px;height:3px;border-radius:50%;background:#000;opacity:0}nav>a:hover::after,nav>div:hover>a::after{opacity:1}nav>a:hover,nav>div>a:hover{color:inherit}
