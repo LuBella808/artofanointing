@@ -19,4 +19,4 @@ let tries=0;au.addEventListener('playing',()=>{tries=0;if(cur>=0)$('#pm').textCo
 const pod=$('#pod');$('#addpod').onclick=()=>pod.showModal();pod.querySelector('[data-shut]').onclick=()=>pod.close();const link=()=>location.host+'/feed/'+(gated?key:'anointed');
 pod.querySelectorAll('[data-app]').forEach(a=>{const L=link(),x=a.dataset.app;a.href=x.startsWith('overcast')?'overcast://x-callback-url/add?url='+encodeURIComponent('https://'+L):x+L});
 $('#copy').onclick=async()=>{const L='https://'+link();try{await navigator.clipboard.writeText(L);$('#podn').textContent='Copied. In your podcast app, choose “Add a show by URL” or “Follow a show by URL” and paste it.'}catch{$('#podn').textContent=L}};
-const h=new Date().getHours(),now=h>=4&&h<11?'Morning':h>=11&&h<18?'Midday':'Night';if($('#hail'))$('[data-hour="'+now+'"]').classList.add('here'),$('#hail').textContent={Morning:'Good morning. Begin with Blessing.',Midday:'Pause here. Return to Nectar.',Night:'The day is done. Rest in Temple.'}[now];paint()}
+paint()}
