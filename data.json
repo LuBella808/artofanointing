@@ -535,10 +535,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Body length</th><th>Chest width</th><th>Sleeve length</th></tr><tr><td>S</td><td>27 ⅛</td><td>19 ½</td><td>8 ⅞</td></tr><tr><td>M</td><td>28 ¾</td><td>21</td><td>9 ½</td></tr><tr><td>L</td><td>29 ½</td><td>22 ¼</td><td>9 ⅝</td></tr><tr><td>XL</td><td>30 ¼</td><td>23 ⅜</td><td>9 ⅞</td></tr><tr><td>2XL</td><td>31 ⅛</td><td>25.00</td><td>10</td></tr><tr><td>3XL</td><td>31 ⅞</td><td>26 ⅝</td><td>10 ¼</td></tr><tr><td>4XL</td><td>32 ⅝</td><td>28 ½</td><td>10 ¼</td></tr><tr><td>5XL</td><td>33 ⅛</td><td>30 ½</td><td>10 ¼</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -798,11 +794,12 @@
      "sku": "7747278_17235",
      "i": 0
     }
-   ]
+   ],
+   "small": true
   },
   {
    "h": "guardian-v-neck-tee",
-   "t": "Guardian of Little Souls V-Neck",
+   "t": "Guardian of Little Souls V‑Neck",
    "d": "<p>Celebrate the beauty and strength of motherhood with the \"Guardian of Little Souls\" T-Shirt. Featuring elegant lettering with pastel star accents, this soft, V-neck tee combines style and comfort with a relaxed fit and flattering silhouette. Perfect for casual outings, lounging, or gifting, it honors the love and care moms pour into nurturing their little ones. Wear it proudly as a reminder of motherhood's sacred power and grace!</p><p>This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!</p><ul><li>Heather colors are 52% airlume combed and ring-spun cotton and 48% polyester</li><li>Fabric weight: 4.2 oz./yd.² (142.4 g/m²)</li><li>Yarn diameter: 32 singles</li><li>Soft fabric</li><li>Relaxed fit</li><li>V-neck</li><li>Side-seamed construction</li><li>Blank product sourced from Nicaragua</li></ul>",
    "p": 33,
    "q": 999,
@@ -811,10 +808,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Length</th><th>Chest</th></tr><tr><td>S</td><td>25</td><td>34 - 37</td></tr><tr><td>M</td><td>25 ¼</td><td>38 - 41</td></tr><tr><td>L</td><td>26 ½</td><td>42 - 45</td></tr><tr><td>XL</td><td>27 ½</td><td>46 - 49</td></tr><tr><td>2XL</td><td>28</td><td>50 - 53</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -915,7 +908,7 @@
   },
   {
    "h": "holy-hot-and-humble-v-neck",
-   "t": "Holy, Hot & Humble V-Neck",
+   "t": "Holy, Hot & Humble V‑Neck",
    "d": "<p>Celebrate your divine spirit, radiant beauty, and grounded humility with the \"Holy, Hot &amp; Humble\" T-Shirt. Featuring classic blush-toned lettering, this soft, V-neck tee combines a relaxed fit with a polished look, perfect for any occasion. Designed for mamas who balance grace, confidence, and faith, it’s a stylish statement of empowerment and love. A versatile wardrobe staple, it’s ideal for gifting or everyday wear.</p><p>This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!</p><ul><li>Heather colors are 52% airlume combed and ring-spun cotton and 48% polyester</li><li>Fabric weight: 4.2 oz./yd.² (142.4 g/m²)</li><li>Yarn diameter: 32 singles</li><li>Soft fabric</li><li>Relaxed fit</li><li>V-neck</li><li>Side-seamed construction</li><li>Blank product sourced from Nicaragua</li></ul>",
    "p": 34,
    "q": 999,
@@ -924,10 +917,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Length</th><th>Chest</th></tr><tr><td>S</td><td>25</td><td>34 - 37</td></tr><tr><td>M</td><td>25 ¼</td><td>38 - 41</td></tr><tr><td>L</td><td>26 ½</td><td>42 - 45</td></tr><tr><td>XL</td><td>27 ½</td><td>46 - 49</td></tr><tr><td>2XL</td><td>28</td><td>50 - 53</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -1127,10 +1116,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Shirt width</th><th>Shirt length</th><th>Us sizes</th><th>Eu size</th><th>Uk size</th><th>Sleeve length</th></tr><tr><td>S</td><td>18 ½</td><td>25 ¼</td><td>6-8</td><td>36-38</td><td>10-12</td><td>7 ¾</td></tr><tr><td>M</td><td>20</td><td>26</td><td>10-12</td><td>40-42</td><td>14-16</td><td>8 ¼</td></tr><tr><td>L</td><td>22</td><td>26 ¾</td><td>14-16</td><td>44-46</td><td>18-20</td><td>8 ¾</td></tr><tr><td>XL</td><td>24</td><td>27 ½</td><td>18-20</td><td>48-50</td><td>22-24</td><td>9 ½</td></tr><tr><td>2XL</td><td>26</td><td>28 ¼</td><td>22-24</td><td>52-54</td><td>26-28</td><td>10 ¼</td></tr><tr><td>3XL</td><td>28</td><td>29</td><td>26-28</td><td>56-58</td><td>30-32</td><td>10 ¾</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -1291,10 +1276,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Body length</th><th>Chest</th></tr><tr><td>S</td><td>20 ¼</td><td>33-36</td></tr><tr><td>M</td><td>21 ¼</td><td>37-40</td></tr><tr><td>L</td><td>22 ¼</td><td>41-44</td></tr><tr><td>XL</td><td>23 ¼</td><td>45-48</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -1413,10 +1394,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Length</th><th>Width</th></tr><tr><td>S</td><td>29</td><td>24</td></tr><tr><td>M</td><td>30</td><td>26</td></tr><tr><td>L</td><td>31</td><td>28</td></tr><tr><td>XL</td><td>32</td><td>30</td></tr><tr><td>2XL</td><td>33</td><td>32</td></tr><tr><td>3XL</td><td>34</td><td>34</td></tr><tr><td>4XL</td><td>35</td><td>36</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -1545,7 +1522,7 @@
   },
   {
    "h": "mama-energy-v-neck",
-   "t": "Mama Energy V-Neck",
+   "t": "Mama Energy V‑Neck",
    "d": "<p>Celebrate the nurturing power of motherhood with the \"Mama Energy\" T-Shirt. Featuring a vibrant globe design surrounded by flowers, greenery, and water droplets, it symbolizes the balance and vitality moms bring to the world. Crafted from soft, premium fabric with a relaxed fit and chic V-neck, it’s perfect for casual outings or nature walks. A meaningful and stylish gift for the eco-conscious, soulful mama in your life. 🌎🌿✨</p><p>This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!</p><ul><li>Heather colors are 52% airlume combed and ring-spun cotton and 48% polyester</li><li>Fabric weight: 4.2 oz./yd.² (142.4 g/m²)</li><li>Yarn diameter: 32 singles</li><li>Soft fabric</li><li>Relaxed fit</li><li>V-neck</li><li>Side-seamed construction</li><li>Blank product sourced from Nicaragua</li></ul>",
    "p": 33,
    "q": 999,
@@ -1554,10 +1531,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Length</th><th>Chest</th></tr><tr><td>S</td><td>25</td><td>34 - 37</td></tr><tr><td>M</td><td>25 ¼</td><td>38 - 41</td></tr><tr><td>L</td><td>26 ½</td><td>42 - 45</td></tr><tr><td>XL</td><td>27 ½</td><td>46 - 49</td></tr><tr><td>2XL</td><td>28</td><td>50 - 53</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -1667,10 +1640,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Shirt width</th><th>Shirt length</th><th>Us sizes</th><th>Eu size</th><th>Uk size</th><th>Sleeve length</th></tr><tr><td>S</td><td>18 ½</td><td>25 ¼</td><td>6-8</td><td>36-38</td><td>10-12</td><td>7 ¾</td></tr><tr><td>M</td><td>20</td><td>26</td><td>10-12</td><td>40-42</td><td>14-16</td><td>8 ¼</td></tr><tr><td>L</td><td>22</td><td>26 ¾</td><td>14-16</td><td>44-46</td><td>18-20</td><td>8 ¾</td></tr><tr><td>XL</td><td>24</td><td>27 ½</td><td>18-20</td><td>48-50</td><td>22-24</td><td>9 ½</td></tr><tr><td>2XL</td><td>26</td><td>28 ¼</td><td>22-24</td><td>52-54</td><td>26-28</td><td>10 ¼</td></tr><tr><td>3XL</td><td>28</td><td>29</td><td>26-28</td><td>56-58</td><td>30-32</td><td>10 ¾</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -1846,10 +1815,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Shirt width</th><th>Shirt length</th><th>Us sizes</th><th>Eu size</th><th>Uk size</th><th>Sleeve length</th></tr><tr><td>S</td><td>18 ½</td><td>25 ¼</td><td>6-8</td><td>36-38</td><td>10-12</td><td>7 ¾</td></tr><tr><td>M</td><td>20</td><td>26</td><td>10-12</td><td>40-42</td><td>14-16</td><td>8 ¼</td></tr><tr><td>L</td><td>22</td><td>26 ¾</td><td>14-16</td><td>44-46</td><td>18-20</td><td>8 ¾</td></tr><tr><td>XL</td><td>24</td><td>27 ½</td><td>18-20</td><td>48-50</td><td>22-24</td><td>9 ½</td></tr><tr><td>2XL</td><td>26</td><td>28 ¼</td><td>22-24</td><td>52-54</td><td>26-28</td><td>10 ¼</td></tr><tr><td>3XL</td><td>28</td><td>29</td><td>26-28</td><td>56-58</td><td>30-32</td><td>10 ¾</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -1917,17 +1882,12 @@
   },
   {
    "h": "coffee-and-love-v-neck",
-   "t": "Coffee and Love V-Neck",
+   "t": "Coffee and Love V‑Neck",
    "d": "<p>Start your day with a dose of love and caffeine! This charming design features a heartfelt message surrounded by whimsical hearts and cozy coffee cups, making it the perfect expression for coffee lovers and those who cherish warm connections. Whether you're gifting it to your favorite mama, partner, or bestie, this design is a sweet reminder of how they brighten your mornings, just like that first sip of coffee. ☕❤️ Perfect for casual outings, coffee dates, or lounging at home!</p><p>This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!</p><ul><li>Heather colors are 52% airlume combed and ring-spun cotton and 48% polyester</li><li>Fabric weight: 4.2 oz./yd.² (142.4 g/m²)</li><li>Yarn diameter: 32 singles</li><li>Soft fabric</li><li>Relaxed fit</li><li>V-neck</li><li>Side-seamed construction</li><li>Blank product sourced from Nicaragua</li></ul>",
    "p": 32.5,
    "q": 999,
    "kind": "tee",
-   "acc": [
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please choose your size with care.</p>"
-    ]
-   ],
+   "acc": [],
    "needs": false,
    "img": [
     {
@@ -1990,10 +1950,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Body length</th><th>Chest width</th><th>Sleeve length</th></tr><tr><td>S</td><td>27 ⅛</td><td>19 ½</td><td>8 ⅞</td></tr><tr><td>M</td><td>28 ¾</td><td>21</td><td>9 ½</td></tr><tr><td>L</td><td>29 ½</td><td>22 ¼</td><td>9 ⅝</td></tr><tr><td>XL</td><td>30 ¼</td><td>23 ⅜</td><td>9 ⅞</td></tr><tr><td>2XL</td><td>31 ⅛</td><td>25.00</td><td>10</td></tr><tr><td>3XL</td><td>31 ⅞</td><td>26 ⅝</td><td>10 ¼</td></tr><tr><td>4XL</td><td>32 ⅝</td><td>28 ½</td><td>10 ¼</td></tr><tr><td>5XL</td><td>33 ⅛</td><td>30 ½</td><td>10 ¼</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -2132,7 +2088,8 @@
      "sku": "2803734_17235",
      "i": 3
     }
-   ]
+   ],
+   "small": true
   },
   {
    "h": "but-first-god-tee",
@@ -2145,10 +2102,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Length</th><th>Chest</th><th>Sleeve length</th></tr><tr><td>S</td><td>28 ⅜</td><td>31-34</td><td>9 ¼</td></tr><tr><td>M</td><td>29 ⅛</td><td>35-38</td><td>9 ½</td></tr><tr><td>L</td><td>29 ⅞</td><td>39-41</td><td>9 ⅝</td></tr><tr><td>XL</td><td>31 ⅛</td><td>42-45</td><td>9 ⅞</td></tr><tr><td>2XL</td><td>32 ⅛</td><td>46-48</td><td>10</td></tr><tr><td>3XL</td><td>33 ⅛</td><td>49-51</td><td>10 ¼</td></tr><tr><td>4XL</td><td>33 ⅞</td><td>52-54</td><td>10 ¼</td></tr><tr><td>5XL</td><td>34 ⅝</td><td>55-57</td><td>10 ¼</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -2300,10 +2253,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Length</th><th>Chest</th><th>Sleeve length</th></tr><tr><td>S</td><td>28 ⅜</td><td>31-34</td><td>9 ¼</td></tr><tr><td>M</td><td>29 ⅛</td><td>35-38</td><td>9 ½</td></tr><tr><td>L</td><td>29 ⅞</td><td>39-41</td><td>9 ⅝</td></tr><tr><td>XL</td><td>31 ⅛</td><td>42-45</td><td>9 ⅞</td></tr><tr><td>2XL</td><td>32 ⅛</td><td>46-48</td><td>10</td></tr><tr><td>3XL</td><td>33 ⅛</td><td>49-51</td><td>10 ¼</td></tr><tr><td>4XL</td><td>33 ⅞</td><td>52-54</td><td>10 ¼</td></tr><tr><td>5XL</td><td>34 ⅝</td><td>55-57</td><td>10 ¼</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -2394,10 +2343,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Length</th><th>Chest</th><th>Sleeve length</th></tr><tr><td>S</td><td>28</td><td>13 ⅜-14 ⅝</td><td>8 ¼</td></tr><tr><td>M</td><td>29 ⅛</td><td>15 -16 ⅛</td><td>8 ½</td></tr><tr><td>L</td><td>29 ⅞</td><td>16 ½-17 ¾</td><td>8 ⅝</td></tr><tr><td>XL</td><td>31 ⅛</td><td>18 ⅛-19 ¼</td><td>8 ⅞</td></tr><tr><td>2XL</td><td>32 ⅛</td><td>19 ¾-20 ⅞</td><td>9</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -2552,10 +2497,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Length</th><th>Chest</th><th>Sleeve length</th></tr><tr><td>S</td><td>28 ⅜</td><td>31-34</td><td>9 ¼</td></tr><tr><td>M</td><td>29 ⅛</td><td>35-38</td><td>9 ½</td></tr><tr><td>L</td><td>29 ⅞</td><td>39-41</td><td>9 ⅝</td></tr><tr><td>XL</td><td>31 ⅛</td><td>42-45</td><td>9 ⅞</td></tr><tr><td>2XL</td><td>32 ⅛</td><td>46-48</td><td>10</td></tr><tr><td>3XL</td><td>33 ⅛</td><td>49-51</td><td>10 ¼</td></tr><tr><td>4XL</td><td>33 ⅞</td><td>52-54</td><td>10 ¼</td></tr><tr><td>5XL</td><td>34 ⅝</td><td>55-57</td><td>10 ¼</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -2737,7 +2678,7 @@
   },
   {
    "h": "wild-and-faithful-v-neck",
-   "t": "Wild & Faithful V-Neck",
+   "t": "Wild & Faithful V‑Neck",
    "d": "<p>Bold, fierce, and fabulous, just like the mama wearing it. Our Pink Leopard Mama V-neck tee is made for women who carry both sass and spirit in equal measure. With a vibrant leopard print and stylish script, this shirt celebrates the wild beauty of spiritual motherhood, where strength meets playfulness and grace roars loud.</p><p>Designed with a relaxed fit and ultra-soft fabric, it’s your go-to for errands, brunch, or simply slaying the day with faith and flair. The flattering V-neck adds just the right touch of femininity, while the breathable cotton-poly blend keeps you comfy and confident all day long.</p><p>This product is made especially for you as soon as you place an order, which is why it takes us a bit longer to deliver it to you. Making products on demand instead of in bulk helps reduce overproduction, so thank you for making thoughtful purchasing decisions!</p><ul><li>Heather colors are 52% airlume combed and ring-spun cotton and 48% polyester</li><li>Fabric weight: 4.2 oz./yd.² (142.4 g/m²)</li><li>Yarn diameter: 32 singles</li><li>Soft fabric</li><li>Relaxed fit</li><li>V-neck</li><li>Side-seamed construction</li><li>Blank product sourced from Nicaragua</li></ul>",
    "p": 34,
    "q": 999,
@@ -2746,10 +2687,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Length</th><th>Chest</th></tr><tr><td>S</td><td>25</td><td>34 - 37</td></tr><tr><td>M</td><td>25 ¼</td><td>38 - 41</td></tr><tr><td>L</td><td>26 ½</td><td>42 - 45</td></tr><tr><td>XL</td><td>27 ½</td><td>46 - 49</td></tr><tr><td>2XL</td><td>28</td><td>50 - 53</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -2859,10 +2796,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Length</th><th>Chest</th><th>Sleeve length</th></tr><tr><td>S</td><td>28 ⅜</td><td>31-34</td><td>9 ¼</td></tr><tr><td>M</td><td>29 ⅛</td><td>35-38</td><td>9 ½</td></tr><tr><td>L</td><td>29 ⅞</td><td>39-41</td><td>9 ⅝</td></tr><tr><td>XL</td><td>31 ⅛</td><td>42-45</td><td>9 ⅞</td></tr><tr><td>2XL</td><td>32 ⅛</td><td>46-48</td><td>10</td></tr><tr><td>3XL</td><td>33 ⅛</td><td>49-51</td><td>10 ¼</td></tr><tr><td>4XL</td><td>33 ⅞</td><td>52-54</td><td>10 ¼</td></tr><tr><td>5XL</td><td>34 ⅝</td><td>55-57</td><td>10 ¼</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
@@ -3095,10 +3028,6 @@
     [
      "Size guide, in inches",
      "<table class=\"sz\"><tr><th>Size</th><th>Length</th><th>Chest</th><th>Sleeve length</th></tr><tr><td>S</td><td>28 ⅜</td><td>31-34</td><td>9 ¼</td></tr><tr><td>M</td><td>29 ⅛</td><td>35-38</td><td>9 ½</td></tr><tr><td>L</td><td>29 ⅞</td><td>39-41</td><td>9 ⅝</td></tr><tr><td>XL</td><td>31 ⅛</td><td>42-45</td><td>9 ⅞</td></tr><tr><td>2XL</td><td>32 ⅛</td><td>46-48</td><td>10</td></tr><tr><td>3XL</td><td>33 ⅛</td><td>49-51</td><td>10 ¼</td></tr><tr><td>4XL</td><td>33 ⅞</td><td>52-54</td><td>10 ¼</td></tr><tr><td>5XL</td><td>34 ⅝</td><td>55-57</td><td>10 ¼</td></tr></table>"
-    ],
-    [
-     "Made for you",
-     "<p>Each piece is printed when you order it, so please check the size guide before you choose.</p>"
     ]
    ],
    "needs": false,
