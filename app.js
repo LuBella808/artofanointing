@@ -18,3 +18,5 @@ if(!still){const io=new IntersectionObserver(a=>a.forEach(({target:v,isIntersect
 // Desktop: each photo condenses as the next card slides over it
 const cards=$$('.cards .panel');if(cards.length&&!still){let q=0;const run=()=>{q=0;cards.forEach((c,i)=>{const n=cards[i+1];c.style.setProperty('--p',n&&innerWidth>=900?Math.max(0,Math.min(1,1-(n.getBoundingClientRect().top-84)/(c.offsetHeight+26))).toFixed(3):0)})};const ask=()=>{q=q||requestAnimationFrame(run)};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);run()}
 draw()}
+
+if(new URLSearchParams(location.search).get('checkout')==='wait')document.querySelectorAll('.buy .wait').forEach(p=>p.hidden=false);

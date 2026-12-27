@@ -1,1 +1,52 @@
-{"framework": null, "buildCommand": "node build.js", "installCommand": "npm ci", "outputDirectory": "dist", "cleanUrls": true, "headers": [{"source": "/(.*)", "headers": [{"key": "X-Robots-Tag", "value": "noindex"}]}], "redirects": [{"source": "/blogs/:path*", "destination": "/", "permanent": false}]}
+{
+ "framework": null,
+ "buildCommand": "node build.js",
+ "installCommand": "npm ci",
+ "outputDirectory": "dist",
+ "cleanUrls": true,
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ]
+  },
+  {
+   "source": "/listen/(.*)",
+   "headers": [
+    {
+     "key": "Referrer-Policy",
+     "value": "no-referrer"
+    },
+    {
+     "key": "Cache-Control",
+     "value": "private, no-store"
+    }
+   ]
+  }
+ ],
+ "redirects": [
+  {
+   "source": "/blogs/:path*",
+   "destination": "/",
+   "permanent": false
+  }
+ ],
+ "rewrites": [
+  {
+   "source": "/feed/:k",
+   "destination": "/api/feed?k=:k"
+  },
+  {
+   "source": "/play/:k/:f",
+   "destination": "/api/audio?k=:k&f=:f"
+  },
+  {
+   "source": "/cover/:s",
+   "destination": "/api/cover?s=:s"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+const blob=require('@vercel/blob'),{opt}=require('../buyers.js');
+module.exports=async(req,res)=>{const s=String(req.query.s||'').replace('.jpg','');if(!['course','anointed'].includes(s))return res.status(404).end();try{const r=await blob.get(s+'/cover.jpg',opt());if(!r?.stream)return res.status(404).end();res.setHeader('Content-Type',r.blob.contentType||'image/jpeg');res.setHeader('Cache-Control','public, max-age=86400');res.status(200).send(Buffer.from(await new Response(r.stream).arrayBuffer()))}catch(e){console.error('cover',e.message);res.status(503).end()}};

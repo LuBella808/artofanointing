@@ -1,0 +1,20 @@
+// Buyer access. Each buyer gets one long random key, kept in private storage as access/<key>.json.
+// To switch someone off, set "off": true in her file (or refund her in Stripe).
+const crypto=require('crypto'),blob=require('@vercel/blob'),{auth}=require('./audio-store.js');
+const opt=()=>{const a=auth();if(!a)throw Error('storage not connected');return{...a,access:'private'}};
+const stripe=async(path,body)=>{const key=process.env.STRIPE_SECRET_KEY;if(!key)throw Error('Stripe key missing');
+// A live key only works on the live site, so a test site can never charge a real card.
+if(process.env.VERCEL_ENV!=='production'&&!/^(sk|rk)_test_/.test(key))throw Error('test site needs a Stripe test key');
+const r=await fetch('https://api.stripe.com/v1/'+path,{method:body?'POST':'GET',headers:{Authorization:'Bearer '+key,...(body?{'Content-Type':'application/x-www-form-urlencoded'}:{})},body:body?new URLSearchParams(body):undefined}),j=await r.json();if(!r.ok)throw Error('Stripe: '+(j.error?.message||r.status).replace(/sk_\w+/g,'[key]'));return j};
+const read=async p=>{const r=await blob.get(p,{...opt(),useCache:false});return r?.stream?JSON.parse(await new Response(r.stream).text()):null};
+const write=(p,o,over)=>blob.put(p,JSON.stringify(o),{...opt(),contentType:'application/json',addRandomSuffix:false,allowOverwrite:over});
+const paid=s=>s.metadata?.show==='course'&&s.status==='complete'&&(s.payment_status==='paid'||s.payment_status==='no_payment_required');
+// Called after checkout. The same purchase always returns the same key.
+const grant=async id=>{if(!/^cs_(test|live)_\w{10,250}$/.test(id))return null;const s=await stripe('checkout/sessions/'+id);if(!paid(s))return null;const sp='orders/'+id+'.json';let o=await read(sp).catch(()=>null);
+if(!o){o={key:crypto.randomBytes(24).toString('base64url')};try{await write(sp,o,false)}catch(e){o=await read(sp);if(!o)throw e}}
+const ap='access/'+o.key+'.json';if(!await read(ap).catch(()=>null))await write(ap,{show:'course',session:id,email:s.customer_details?.email||'',name:s.customer_details?.name||'',since:new Date().toISOString(),off:false},true);return o.key};
+const seen=new Map();
+const allowed=async key=>{if(!/^[\w-]{32}$/.test(key||''))return false;const c=seen.get(key);if(c&&c.t>Date.now())return c.ok;const a=await read('access/'+key+'.json');let ok=!!a&&!a.off;
+if(ok&&a.session)try{const s=await stripe('checkout/sessions/'+a.session+'?expand[]=payment_intent.latest_charge');if(s.payment_intent?.latest_charge?.refunded)ok=false}catch(e){console.error('refund check skipped:',e.message)}
+if(seen.size>500)seen.clear();seen.set(key,{ok,t:Date.now()+3e5});return ok};
+module.exports={stripe,grant,allowed,opt};
