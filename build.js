@@ -2,7 +2,7 @@
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
 const D=JSON.parse(fs.readFileSync('data.json','utf8')),P=D.products,by=h=>P.find(p=>p.h===h);
 const F=n=>'https://cdn.shopify.com/s/files/1/0694/3919/3262/files/'+n,jobs=new Map();
-const img=(u,w=1200)=>{const k=u+'|'+w;if(!jobs.has(k))jobs.set(k,'/img/'+crypto.createHash('sha1').update(k).digest('hex').slice(0,14)+(/\.png/i.test(u)?'.png':'.jpg'));return jobs.get(k)};
+const img=(u,w=1200)=>{if(u.startsWith('/media/'))return u;const k=u+'|'+w;if(!jobs.has(k))jobs.set(k,'/img/'+crypto.createHash('sha1').update(k).digest('hex').slice(0,14)+(/\.png/i.test(u)?'.png':'.jpg'));return jobs.get(k)};
 const vjobs=new Map();const V=(id,hd,sd)=>{const b='https://cdn.shopify.com/videos/c/vp/'+id+'/'+id+'.';vjobs.set(id+'-hd.mp4',b+hd+'.mp4');vjobs.set(id+'-sd.mp4',b+sd+'.mp4');return id};
 const clip=(id,l)=>`<video data-hd="/media/${id}-hd.mp4" data-sd="/media/${id}-sd.mp4" poster="${img(F('preview_images/'+id+'.thumbnail.0000000000.jpg'),1000)}" muted loop playsinline preload="none" aria-label="${l}"></video>`;
 const VM=V('010f5cf8d7954ae49b52cab1e86939a7','HD-1080p-4.8Mbps-48579386','SD-480p-1.2Mbps-48579386'),VE=V('6c055c32046a4b499763de890b7922c1','HD-1080p-4.8Mbps-51864976','SD-480p-1.2Mbps-51864976'),VS=V('ff25e365d75d4a2dbd460aa5e1a2266f','HD-1080p-2.5Mbps-56587325','SD-480p-0.9Mbps-56587325'),VT=V('53ae87ddd38f41a0b8a0183c73e9b18c','HD-720p-4.5Mbps-59253638','SD-480p-1.5Mbps-59253638'),VC=V('4ed352ab0f6f4c8aa284764f1c4d4063','HD-1080p-3.3Mbps-47529276','SD-480p-1.0Mbps-47529276');
