@@ -75,3 +75,4 @@ nav ul{border:0;left:-15px;min-width:190px;padding:8px 17px 12px;font-size:14px}
 @media(min-width:821px){.quiet .menu ul{right:auto;width:400px;padding-left:max(24px,calc(50vw - 587px));box-sizing:content-box;border-right:1.5px solid #000}}
 .how{border:1.5px solid var(--teal);border-radius:8px;padding:14px 18px;margin:16px 0 22px}.how p{margin:4px 0 0}.next{padding-left:1.2em;margin:18px 0 0}.next li{margin:0 0 16px;padding-left:6px}.dl{display:grid;grid-template-columns:240px 1fr;gap:8px 34px;padding:26px 0;border-bottom:1px solid #0003}.dl h2{font-size:23px;line-height:1.25}.dl p{margin:0 0 8px}@media(max-width:700px){.dl{grid-template-columns:1fr}}
 #ship[hidden]{display:none}
+.p .kind{display:block;margin-top:3px;font-size:14px;color:var(--teal)}
