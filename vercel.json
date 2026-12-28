@@ -1,147 +1,151 @@
 {
- "framework": null,
- "buildCommand": "node build.js",
- "installCommand": "npm ci",
- "outputDirectory": "dist",
- "cleanUrls": true,
- "headers": [
-  {
-   "source": "/(.*)",
-   "headers": [
+  "framework": null,
+  "buildCommand": "node build.js",
+  "installCommand": "npm ci",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "headers": [
     {
-     "key": "X-Robots-Tag",
-     "value": "noindex"
-    }
-   ]
-  },
-  {
-   "source": "/listen/(.*)",
-   "headers": [
-    {
-     "key": "Referrer-Policy",
-     "value": "no-referrer"
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     },
     {
-     "key": "Cache-Control",
-     "value": "private, no-store"
+      "source": "/listen/(.*)",
+      "headers": [
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        }
+      ]
     }
-   ]
-  }
- ],
- "redirects": [
-  {
-   "source": "/blogs/:path*",
-   "destination": "/",
-   "permanent": false
-  },
-  {
-   "source": "/products/guardian-of-little-souls-shirt-oversized-mom-tee-spiritual-motherhood-t-shirt-minimalist-mama-gift-trendy-streetwear-for-moms",
-   "destination": "/collections/t-shirts",
-   "permanent": false
-  },
-  {
-   "source": "/products/sacred-mama-energy-shirt-organic-cotton-mom-tee-spiritual-motherhood-t-shirt-crystal-starry-design-eco-friendly-gift-for-moms",
-   "destination": "/products/sacred-mama-energy-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/guardian-of-little-souls-shirt-v-neck-mom-tee-soft-relaxed-fit-motherhood-t-shirt-meaningful-gift-for-moms-feminine-mama-shirt",
-   "destination": "/products/guardian-v-neck-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/holy-hot-humble-shirt-faith-based-v-neck-tee-christian-mom-shirt-feminine-relaxed-fit-t-shirt-inspirational-gift-for-women",
-   "destination": "/products/holy-hot-and-humble-v-neck",
-   "permanent": false
-  },
-  {
-   "source": "/products/mystic-mama-shirt-free-spirited-artistic-mom-tee-whimsical-boho-t-shirt-soft-bella-canvas-relaxed-fit-gift-for-creative-moms",
-   "destination": "/products/mystic-mama-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/guardian-of-little-souls-shirt-longline-mom-tee-soft-cotton-motherhood-t-shirt-minimalist-mama-gift-aesthetic-mom-outfit",
-   "destination": "/products/guardian-longline-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/im-covered-in-prayer-shirt-christian-faith-t-shirt-retro-spiritual-tee-inspirational-bible-verse-shirt-gift-for-women-of-faith",
-   "destination": "/collections/t-shirts",
-   "permanent": false
-  },
-  {
-   "source": "/products/mama-energy-shirt-earthy-v-neck-mom-tee-eco-conscious-motherhood-t-shirt-nature-inspired-mama-gift-relaxed-fit-feminine-tee",
-   "destination": "/products/mama-energy-v-neck",
-   "permanent": false
-  },
-  {
-   "source": "/products/motherhearted-shirt-floral-motherhood-tee-tree-of-life-mom-shirt-soft-cotton-relaxed-fit-t-shirt-meaningful-gift-for-moms",
-   "destination": "/products/motherhearted-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/mama-magic-shirt-turning-tears-into-giggles-tee-cute-mom-t-shirt-soft-relaxed-fit-bella-canvas-gift-for-moms-motherhood-tee",
-   "destination": "/products/mama-magic-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/coffee-and-love-shirt-cute-coffee-lover-tee-cozy-v-neck-soft-relaxed-fit-gift-for-moms-wives-besties-morning-coffee-shirt",
-   "destination": "/products/coffee-and-love-v-neck",
-   "permanent": false
-  },
-  {
-   "source": "/products/pray-hustle-shine-shirt-faith-ambition-mom-tee-retro-christian-t-shirt-soft-cotton-feminine-fit-motivational-gift-for-moms",
-   "destination": "/products/pray-hustle-shine-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/faith-filled-mama-tee-but-first-god-organic-cotton-t-shirt-for-moms-who-put-god-first-soft-stylish-spirit-led-gift-idea",
-   "destination": "/products/but-first-god-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/mama-on-a-mission-tee-anointed-mama-celestial-cotton-shirt-for-moms-soft-sweet-gift-for-baby-showers-mom-life",
-   "destination": "/products/anointed-mama-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/natural-mystic-mama-t-shirt-organic-cotton-celestial-tee-for-spiritual-moms-soft-ethereal-gift-for-nature-loving-mothers",
-   "destination": "/products/natural-mystic-mama-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/faith-nature-t-shirt-for-women-grounded-in-grace-organic-cotton-tee-with-elegant-typography-and-botanical-motifs",
-   "destination": "/products/grounded-in-grace-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/wild-faithful-mama-tee-pink-leopard-print-women-s-v-neck-t-shirt-soft-cotton-blend-with-relaxed-fit-for-sassy-strong-mamas",
-   "destination": "/products/wild-and-faithful-v-neck",
-   "permanent": false
-  },
-  {
-   "source": "/products/sacred-motherhood-t-shirt-organic-cotton-celestial-tee-for-spiritual-moms-earthy-retro-inspired-gift-for-the-divine-feminine",
-   "destination": "/products/sacred-motherhood-tee",
-   "permanent": false
-  },
-  {
-   "source": "/products/soulfully-mama-t-shirt-retro-organic-cotton-tee-for-heart-led-moms-soft-groovy-gift-for-soulful-free-spirited-moms",
-   "destination": "/products/soulfully-mama-tee",
-   "permanent": false
-  }
- ],
- "rewrites": [
-  {
-   "source": "/feed/:k",
-   "destination": "/api/feed?k=:k"
-  },
-  {
-   "source": "/play/:k/:f",
-   "destination": "/api/audio?k=:k&f=:f"
-  },
-  {
-   "source": "/cover/:s",
-   "destination": "/api/cover?s=:s"
-  }
- ]
+  ],
+  "redirects": [
+    {
+      "source": "/blogs/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/products/guardian-of-little-souls-shirt-oversized-mom-tee-spiritual-motherhood-t-shirt-minimalist-mama-gift-trendy-streetwear-for-moms",
+      "destination": "/collections/t-shirts",
+      "permanent": false
+    },
+    {
+      "source": "/products/sacred-mama-energy-shirt-organic-cotton-mom-tee-spiritual-motherhood-t-shirt-crystal-starry-design-eco-friendly-gift-for-moms",
+      "destination": "/products/sacred-mama-energy-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/guardian-of-little-souls-shirt-v-neck-mom-tee-soft-relaxed-fit-motherhood-t-shirt-meaningful-gift-for-moms-feminine-mama-shirt",
+      "destination": "/products/guardian-v-neck-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/holy-hot-humble-shirt-faith-based-v-neck-tee-christian-mom-shirt-feminine-relaxed-fit-t-shirt-inspirational-gift-for-women",
+      "destination": "/products/holy-hot-and-humble-v-neck",
+      "permanent": false
+    },
+    {
+      "source": "/products/mystic-mama-shirt-free-spirited-artistic-mom-tee-whimsical-boho-t-shirt-soft-bella-canvas-relaxed-fit-gift-for-creative-moms",
+      "destination": "/products/mystic-mama-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/guardian-of-little-souls-shirt-longline-mom-tee-soft-cotton-motherhood-t-shirt-minimalist-mama-gift-aesthetic-mom-outfit",
+      "destination": "/products/guardian-longline-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/im-covered-in-prayer-shirt-christian-faith-t-shirt-retro-spiritual-tee-inspirational-bible-verse-shirt-gift-for-women-of-faith",
+      "destination": "/collections/t-shirts",
+      "permanent": false
+    },
+    {
+      "source": "/products/mama-energy-shirt-earthy-v-neck-mom-tee-eco-conscious-motherhood-t-shirt-nature-inspired-mama-gift-relaxed-fit-feminine-tee",
+      "destination": "/products/mama-energy-v-neck",
+      "permanent": false
+    },
+    {
+      "source": "/products/motherhearted-shirt-floral-motherhood-tee-tree-of-life-mom-shirt-soft-cotton-relaxed-fit-t-shirt-meaningful-gift-for-moms",
+      "destination": "/products/motherhearted-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/mama-magic-shirt-turning-tears-into-giggles-tee-cute-mom-t-shirt-soft-relaxed-fit-bella-canvas-gift-for-moms-motherhood-tee",
+      "destination": "/products/mama-magic-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/coffee-and-love-shirt-cute-coffee-lover-tee-cozy-v-neck-soft-relaxed-fit-gift-for-moms-wives-besties-morning-coffee-shirt",
+      "destination": "/products/coffee-and-love-v-neck",
+      "permanent": false
+    },
+    {
+      "source": "/products/pray-hustle-shine-shirt-faith-ambition-mom-tee-retro-christian-t-shirt-soft-cotton-feminine-fit-motivational-gift-for-moms",
+      "destination": "/products/pray-hustle-shine-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/faith-filled-mama-tee-but-first-god-organic-cotton-t-shirt-for-moms-who-put-god-first-soft-stylish-spirit-led-gift-idea",
+      "destination": "/products/but-first-god-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/mama-on-a-mission-tee-anointed-mama-celestial-cotton-shirt-for-moms-soft-sweet-gift-for-baby-showers-mom-life",
+      "destination": "/products/anointed-mama-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/natural-mystic-mama-t-shirt-organic-cotton-celestial-tee-for-spiritual-moms-soft-ethereal-gift-for-nature-loving-mothers",
+      "destination": "/products/natural-mystic-mama-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/faith-nature-t-shirt-for-women-grounded-in-grace-organic-cotton-tee-with-elegant-typography-and-botanical-motifs",
+      "destination": "/products/grounded-in-grace-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/wild-faithful-mama-tee-pink-leopard-print-women-s-v-neck-t-shirt-soft-cotton-blend-with-relaxed-fit-for-sassy-strong-mamas",
+      "destination": "/products/wild-and-faithful-v-neck",
+      "permanent": false
+    },
+    {
+      "source": "/products/sacred-motherhood-t-shirt-organic-cotton-celestial-tee-for-spiritual-moms-earthy-retro-inspired-gift-for-the-divine-feminine",
+      "destination": "/products/sacred-motherhood-tee",
+      "permanent": false
+    },
+    {
+      "source": "/products/soulfully-mama-t-shirt-retro-organic-cotton-tee-for-heart-led-moms-soft-groovy-gift-for-soulful-free-spirited-moms",
+      "destination": "/products/soulfully-mama-tee",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/open/:t",
+      "destination": "/api/welcome?t=:t"
+    },
+    {
+      "source": "/feed/:k",
+      "destination": "/api/feed?k=:k"
+    },
+    {
+      "source": "/play/:k/:f",
+      "destination": "/api/audio?k=:k&f=:f"
+    },
+    {
+      "source": "/cover/:s",
+      "destination": "/api/cover?s=:s"
+    }
+  ]
 }

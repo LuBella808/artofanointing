@@ -1,5 +1,5 @@
 // Starts Stripe checkout for the whole bag. Prices and stock come from data.json here, never from the browser.
-const{stripe}=require('../buyers.js'),P=require('../data.json').products;
+const{stripe,claimId,saveClaim}=require('../buyers.js'),P=require('../data.json').products;
 module.exports=async(req,res)=>{res.setHeader('Cache-Control','no-store');if(req.method!=='POST')return res.redirect(303,'/collections/all');
 let from='/collections/all';try{const u=new URL(req.headers.referer||'');if(u.host===(req.headers['x-forwarded-host']||req.headers.host)&&!u.pathname.startsWith('/api'))from=u.pathname}catch{}
 try{let bag=[];try{bag=JSON.parse(req.body?.bag||'[]')}catch{}
@@ -11,4 +11,4 @@ const k='line_items['+i+++']';b[k+'[quantity]']=String(q);b[k+'[price_data][curr
 if(goods){b['shipping_address_collection[allowed_countries][0]']='US';b['shipping_options[0][shipping_rate_data][type]']='fixed_amount';b['shipping_options[0][shipping_rate_data][display_name]']='Shipping included';b['shipping_options[0][shipping_rate_data][fixed_amount][amount]']='0';b['shipping_options[0][shipping_rate_data][fixed_amount][currency]']='usd'}
 const show=course?'course':'shop';b['metadata[show]']=show;b['payment_intent_data[metadata][show]']=show;const items=list.join(',');for(let n=0;n*490<items.length;n++)b['metadata[items_'+(n+1)+']']=items.slice(n*490,n*490+490);
 b.success_url=base+(course?'/api/welcome?session_id={CHECKOUT_SESSION_ID}':'/thanks');b.cancel_url=base+from+'?checkout=back';
-res.redirect(303,(await stripe('checkout/sessions',b)).url)}catch(e){console.error('checkout',e.message);res.redirect(303,from+'?checkout=wait')}};
+const t=course?claimId():'';b['payment_intent_data[description]']=course?'The Anointed Self-Care Method. Keep this email, it is your way back in. Open your course: '+base+'/open/'+t:'Your Anointed Rituals order. Thank you!';const s=await stripe('checkout/sessions',b);if(t)await saveClaim(t,s.id);res.redirect(303,s.url)}catch(e){console.error('checkout',e.message);res.redirect(303,from+'?checkout=wait')}};

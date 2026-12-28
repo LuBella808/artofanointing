@@ -13,8 +13,12 @@ const paid=s=>s.metadata?.show==='course'&&s.status==='complete'&&(s.payment_sta
 const grant=async id=>{if(!/^cs_(test|live)_\w{10,250}$/.test(id))return null;const s=await stripe('checkout/sessions/'+id);if(!paid(s))return null;const sp='orders/'+id+'.json';let o=await read(sp).catch(()=>null);
 if(!o){o={key:crypto.randomBytes(24).toString('base64url')};try{await write(sp,o,false)}catch(e){o=await read(sp);if(!o)throw e}}
 const ap='access/'+o.key+'.json';if(!await read(ap).catch(()=>null))await write(ap,{show:'course',session:id,email:s.customer_details?.email||'',name:s.customer_details?.name||'',since:new Date().toISOString(),off:false},true);return o.key};
+// The link printed on her Stripe receipt. It is made before she pays and only opens once Stripe says the order is paid.
+const claimId=()=>crypto.randomBytes(24).toString('base64url');
+const saveClaim=(t,session)=>write('claims/'+t+'.json',{session},false);
+const claim=async t=>{if(!/^[\w-]{32}$/.test(t||''))return null;const c=await read('claims/'+t+'.json');return c?grant(c.session):null};
 const seen=new Map();
 const allowed=async key=>{if(!/^[\w-]{32}$/.test(key||''))return false;const c=seen.get(key);if(c&&c.t>Date.now())return c.ok;const a=await read('access/'+key+'.json');let ok=!!a&&!a.off;
 if(ok&&a.session)try{const s=await stripe('checkout/sessions/'+a.session+'?expand[]=payment_intent.latest_charge');if(s.payment_intent?.latest_charge?.refunded)ok=false}catch(e){console.error('refund check skipped:',e.message)}
 if(seen.size>500)seen.clear();seen.set(key,{ok,t:Date.now()+3e5});return ok};
-module.exports={stripe,grant,allowed,opt};
+module.exports={stripe,grant,claimId,saveClaim,claim,allowed,opt};
