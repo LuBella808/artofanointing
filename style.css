@@ -77,3 +77,4 @@ nav ul{border:0;left:-15px;min-width:190px;padding:8px 17px 12px;font-size:14px}
 #ship[hidden]{display:none}
 .p .kind{display:block;margin-top:3px;font-size:14px;color:var(--teal)}
 details.d summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:21px}details.d summary::-webkit-details-marker{display:none}details.d summary::after{content:"+";font:300 26px/1 Inter,system-ui,sans-serif;color:var(--teal)}details.d[open] summary::after{content:"\2212"}details.d summary:hover{color:var(--teal)}details.d>div>:first-child{margin-top:0}details.d>div h3{font-size:18px;margin:20px 0 6px;color:var(--teal)}details.d>div ul{padding-left:1.2em}
+.rose{margin:0 0 8px;font-size:15px}.rose a{color:var(--teal);text-underline-offset:4px}
