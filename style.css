@@ -100,13 +100,16 @@ footer .soc{display:flex;gap:6px;margin:26px 0 10px -10px}footer .soc a{width:44
 @media(max-width:760px){.split{grid-template-columns:1fr}.split img{order:-1;height:auto;aspect-ratio:1.25/1}.split .t{justify-self:start;padding:28px 20px 34px}.cats h3{font-size:20px;line-height:1.25;padding:14px}}
 .cats h3 small{display:block;font:400 15px/1.4 Inter,sans-serif;margin-top:4px}@media(max-width:760px){.cats h3 small{font-size:14px}}
 .journey{padding-bottom:0}.journey .lede{font:400 clamp(20px,1.7vw,24px)/1.45 var(--h);margin:16px 0}.journey dl{margin:26px 0;grid-template-columns:repeat(4,1fr);gap:2px 20px;grid-auto-flow:column;grid-template-rows:auto auto;border-block:1px solid #0003;padding:18px 0}.journey dt{font-size:21px}@media(max-width:600px){.journey dl{grid-auto-flow:row;grid-template-columns:auto 1fr;grid-template-rows:none;gap:8px 24px}}
-/* Golden oil: starts edge to edge, then gently settles into a smaller frame as she scrolls */
-.gold{height:min(60vh,600px);min-height:340px}.gold img{transform-origin:50% 60%}
-@media(min-width:761px){.gold img{transform:scale(.8)}}
-@supports(animation-timeline:view()){@media(min-width:761px) and (prefers-reduced-motion:no-preference){.gold{overflow:visible}.gold img{animation:settle linear both;animation-timeline:view();animation-range:entry 20% cover 52%}}}
-@keyframes settle{from{transform:scale(1)}to{transform:scale(.76)}}
-@media(max-width:760px){.gold{height:46vh}}
+/* Golden oil: a still, edge to edge band */
+.gold{height:min(42vh,420px);min-height:260px}@media(max-width:760px){.gold{height:32vh;min-height:220px}}
 
 /* Homepage hero: the silk dance crossfades with the olive tree clip */
 .hero .two{opacity:0;transition:opacity 1.4s ease}.hero .two.on{opacity:1}
 .hero video.two{margin:0}
+
+/* Reviews: "Kind words" on product pages and the homepage, the share form, and the private approval page */
+.words-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 44px;margin-top:34px}.words-in figure{margin:0;border-top:1px solid #0003;padding-top:22px;display:grid;gap:12px;align-content:start}.words-in blockquote{margin:0;font:400 20px/1.5 var(--h);white-space:pre-line;overflow-wrap:anywhere}.words-in figcaption{font-size:16px}.words-in figcaption a{color:var(--teal)}.words-in img{width:100%;aspect-ratio:1/1;object-fit:cover}.stars{color:#8d5c1f;letter-spacing:.12em;font-size:18px;line-height:1}.stars i{font-style:normal;color:#cfc3b1}
+.sharef{display:grid;gap:22px;max-width:640px;margin-top:30px}.sharef label.f,.sharef fieldset{display:grid;gap:8px;border:0;padding:0;margin:0;font-weight:600}.sharef legend{font-weight:600;padding:0;margin-bottom:8px}.sharef :is(input[type=text],input[type=email],select,textarea){font:400 17px/1.5 Inter,sans-serif;width:100%;padding:12px 14px;border:1px solid #8a857d;border-radius:8px;background:#fff;color:var(--ink)}.sharef textarea{min-height:170px;resize:vertical}.sharef small{font-weight:400;font-size:15px;color:#4d4740}.sharef .yes{display:grid;grid-template-columns:22px 1fr;gap:12px;font-weight:400;align-items:start}.sharef .yes input{width:20px;height:20px;margin:4px 0 0;accent-color:var(--teal)}.sharef .hp{display:none}.sharef [role=alert]{color:#a3211b;margin:0}
+.rate{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:2px}.rate label{position:relative;cursor:pointer;font-size:34px;line-height:1.2;color:#cfc3b1;padding:0 4px}.rate input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.rate label:has(input:checked),.rate label:has(input:checked)~label,.rate label:hover,.rate label:hover~label{color:#8d5c1f}.rate label:has(:focus-visible){outline:3px solid #509db3;outline-offset:2px}
+.rv{border-top:1px solid #0003;padding:24px 0;display:grid;gap:12px}.rv blockquote{margin:0;white-space:pre-line;overflow-wrap:anywhere}.rv img{width:180px}.rv p{margin:0}.rv .do{display:flex;flex-wrap:wrap;gap:10px}
+[data-words][hidden]+.s{padding-top:0}[data-words=""][hidden]+.s{padding-top:clamp(50px,6.5vw,96px)}

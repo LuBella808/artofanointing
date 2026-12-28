@@ -39,3 +39,7 @@ const why=new URLSearchParams(location.search).get('checkout');if(why){$('dialog
 a.addEventListener('timeupdate',()=>{const d=a.currentTime-last;last=a.currentTime;if(b.classList.contains('on'))return;if(d>0&&d<1)t+=d;if(t>3&&!b.src)b.src=b.dataset.b+(innerWidth<800?'-sd.mp4':'-hd.mp4'),b.preload='auto';if(t>8&&b.readyState>3){t=0;b.currentTime=0;b.play().then(()=>b.classList.add('on')).catch(()=>{})}});
 b.addEventListener('timeupdate',()=>{if(b.duration-b.currentTime<1.5)b.classList.remove('on')});
 new IntersectionObserver(([e])=>{if(!b.classList.contains('on'))return;e.isIntersecting?b.play().catch(()=>{}):b.pause()}).observe(b)}}
+
+// Kind words from customers. The section stays hidden until there are approved ones to show.
+{const box=document.querySelector('[data-words]');if(box)fetch('/api/reviews').then(r=>r.ok?r.json():[]).then(a=>{const h=box.dataset.words,x=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),L=(h?a.filter(r=>r.h===h):a.filter(r=>r.fav)).slice(0,h?12:3);if(!L.length)return;const T=JSON.parse(box.dataset.names||'{}');
+box.querySelector('.words-in').innerHTML=L.map(r=>'<figure>'+(r.pic?'<img src="/api/reviews?pic='+x(r.id)+'" alt="Photo from '+x(r.n)+'" loading="lazy">':'')+(r.s?'<div class="stars" role="img" aria-label="'+(+r.s)+' of 5 stars">'+'★'.repeat(+r.s)+'<i>'+'★'.repeat(5-r.s)+'</i></div>':'')+'<blockquote>'+x(r.w)+'</blockquote><figcaption>'+x(r.n)+(!h&&T[r.h]?', on <a href="/products/'+x(r.h)+'">'+x(T[r.h])+'</a>':'')+'</figcaption></figure>').join('');box.hidden=false}).catch(()=>{})}
