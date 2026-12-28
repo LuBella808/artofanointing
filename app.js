@@ -24,8 +24,6 @@ const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 if(still)$$('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause()});
 // Card and course videos load only when they are close, at a smaller size on phones
 if(!still){const io=new IntersectionObserver(a=>a.forEach(({target:v,isIntersecting:on})=>{if(on){if(!v.src)v.src=innerWidth<800?v.dataset.sd:v.dataset.hd;v.play().catch(()=>{})}else v.pause()}),{rootMargin:'200px'});$$('video[data-hd]').forEach(v=>io.observe(v))}
-// Desktop: each photo condenses as the next card slides over it
-const cards=$$('.cards .panel');if(cards.length&&!still){let q=0;const run=()=>{q=0;cards.forEach((c,i)=>{const n=cards[i+1];c.style.setProperty('--p',n&&innerWidth>=900?Math.max(0,Math.min(1,1-(n.getBoundingClientRect().top-84)/(c.offsetHeight+26))).toFixed(3):0)})};const ask=()=>{q=q||requestAnimationFrame(run)};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);run()}
 draw();
 if(location.pathname==='/thanks'){S.bag=[];save()}
 const why=new URLSearchParams(location.search).get('checkout');if(why){$('dialog').showModal();const p=$('#baderr');if(p){p.hidden=false;p.textContent=why.startsWith('stock-')?'Someone else just picked up part of your order. Please lower the amount or remove it, then try again.':why==='back'?'':'Checkout is taking a moment. Please try again.';p.hidden=!p.textContent}history.replaceState(null,'',location.pathname)}}
