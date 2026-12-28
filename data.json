@@ -102,7 +102,16 @@
    "p": 88.0,
    "q": 5,
    "kind": "goods",
-   "acc": [],
+   "acc": [
+    [
+     "The Story",
+     "<p>Let the day dissolve in sacred slowness. Sapphire Nights is an evening ceremony for the skin, the senses, and the soul.</p><p>Rooted in ancient anointing, layered in floral absolutes and resins, and whispered through the language of scent, this ritual is a return to the temple within.</p>"
+    ],
+    [
+     "Prayer & Ritual",
+     "<p>Before sleep, pause. Take a few deep breaths, softening your shoulders, jaw, and heart. Scoop a little butter with the golden spoon, melt it between your palms, and smooth it slowly into your skin. Let it remind you: your body is a temple. Your rest is holy.</p><p><em>“I sink into the arms of night.<br>My spirit is held.<br>My body is safe.<br>My dreams are sacred.”</em></p>"
+    ]
+   ],
    "needs": true,
    "img": [
     {
@@ -124,7 +133,20 @@
    "p": 11.0,
    "q": 999,
    "kind": "audio",
-   "acc": [],
+   "acc": [
+    [
+     "The Story of Leah",
+     "<p><em>“This time I will praise the Lord.”</em> Genesis 29:35</p><p>Leah was the sister Jacob did not choose. She bore children, and she named them prayers. The first three names rose from pain, each one naming what was missing. Then she named her fourth son Judah, saying, <em>This time I will praise the Lord.</em> Her circumstances may have stayed the same. Leah had found her way to a ground that no longer depended on being chosen.</p><p>From Judah’s line came King David. Her endurance was the soil that inheritance grew from.</p><p>Restoration is for the woman who is rebuilding, day by day, prayer by prayer. It smells like the earth after rain, like roots and resilience.</p>"
+    ],
+    [
+     "The Prayer",
+     "<p><em>“I am still here, and that is enough for today. I release what I have been carrying that is not mine to carry. I receive the strength that comes from having continued. Root me, God. Hold what I cannot hold. And let whatever is growing in the hidden places of this season come to its fullness in your time.”</em></p>"
+    ],
+    [
+     "What to Expect",
+     "<p>A guided anointing ritual with breathwork, tapping and prayer. Find a quiet place, bring any oil you love, and press play. You can return to it as often as you like.</p>"
+    ]
+   ],
    "needs": false,
    "img": [
     {
@@ -151,7 +173,20 @@
    "p": 11.0,
    "q": 999,
    "kind": "audio",
-   "acc": [],
+   "acc": [
+    [
+     "The Story of Rachel",
+     "<p><em>“They seemed to him but a few days, for the love he had for her.”</em> Genesis 29:20</p><p>Rachel was loved extravagantly, and she suffered extravagantly, and both are true at once. She was seen, she was wanted, and then came the years of longing for a child while her own arms stayed empty. She loved fiercely, grieved honestly, and wanted without apology.</p><p>Grace is the quality of a heart that stays open through longing and grief. It is the willingness, even in the hardest seasons, to let your heart stay soft.</p><p>This oil is built around rose, whose petals unfold in circles outward from the center.</p>"
+    ],
+    [
+     "The Prayer",
+     "<p><em>“I soften. What I have been holding tightly, I release into your hands. Where I have closed in protection, help me open in trust. Let my heart stay capable of love, of grief, of the full range of what it means to feel. I receive your grace, and I ask to pass it on.”</em></p>"
+    ],
+    [
+     "What to Expect",
+     "<p>A guided anointing ritual with breathwork, tapping and prayer. Find a quiet place, bring any oil you love, and press play. You can return to it as often as you like.</p>"
+    ]
+   ],
    "needs": false,
    "img": [
     {
@@ -178,7 +213,20 @@
    "p": 11.0,
    "q": 999,
    "kind": "audio",
-   "acc": [],
+   "acc": [
+    [
+     "The Story of Rebecca",
+     "<p><em>“I will go.”</em> Genesis 24:58</p><p>She was at the well when the servant arrived, her water jar on her shoulder, and when he asked for a sip, she gave him more than he asked for.</p><p>Later, when she was asked to leave for a country she had never seen, her family wanted her to wait ten days. Rebecca, who had not hesitated at the well, did not hesitate now. She said, <em>I will go.</em> She trusted something that had spoken to her before she had words for it.</p><p>Intuition is for the woman who is learning, or relearning, to trust what she already senses.</p>"
+    ],
+    [
+     "The Prayer",
+     "<p><em>“I trust what I know before I can explain it. Clear my vision, God. Help me hear the still, small voice beneath the noise of this day. What I sense, let me trust. Where my spirit leans, let me follow, without waiting for permission I do not need.”</em></p>"
+    ],
+    [
+     "What to Expect",
+     "<p>A guided anointing ritual with breathwork, tapping and prayer. Find a quiet place, bring any oil you love, and press play. You can return to it as often as you like.</p>"
+    ]
+   ],
    "needs": false,
    "img": [
     {
@@ -200,7 +248,20 @@
    "p": 11.0,
    "q": 999,
    "kind": "audio",
-   "acc": [],
+   "acc": [
+    [
+     "The Story of Sarah",
+     "<p><em>“Is anything too hard for the Lord?”</em> Genesis 18:14</p><p>Sarah laughed. It is one of the most human moments in all of Genesis, and one of the most tender. She had been faithful through decades of waiting, carrying a promise for longer than most of us will wait for anything. When she heard she would bear a child within the year, she gave the laugh of a woman whose hope has been put off so long that her body has forgotten how to receive it.</p><p>A year later she was holding her son, and she laughed again. This time the sound was entirely different. She named him Isaac, which means laughter.</p><p>Devotion is for the woman who keeps showing up through the long stretches when nothing seems to be happening, and who is still, somehow, here.</p>"
+    ],
+    [
+     "The Prayer",
+     "<p><em>“I choose to remain. In the silence and in the speaking, in the abundance and in the waiting, I remain. God, meet me in the ordinary hours of this day. Let my faithfulness be enough, even when I cannot feel it. Lead me where I cannot yet see.”</em></p>"
+    ],
+    [
+     "What to Expect",
+     "<p>A guided anointing ritual with breathwork, tapping and prayer. Find a quiet place, bring any oil you love, and press play. You can return to it as often as you like.</p>"
+    ]
+   ],
    "needs": false,
    "img": [
     {
@@ -223,11 +284,28 @@
   {
    "h": "anointed-rose-ritual-oil-audio-restoration",
    "t": "Restoration: Anointing Prayer Oil + Audio",
-   "d": "<p><strong>1 oz / 30 ml | Anointing Prayer Oil Guided Ritual Audio</strong></p> <p>Find <strong>healing, renewal, and deep replenishment</strong> with the <strong>Restoration Anointing Prayer</strong> <strong>Oil</strong>, blended with <strong>pure Holy Land olive oil</strong> and botanicals known for their <strong>grounding</strong>, <strong>strengthening, and restorative properties</strong>.</p> <p>Inspired by<strong>Leah, the Matriarch of Restoration</strong>, this blend supports you in <strong>releasing heaviness, reclaiming your wholeness, and allowing deep renewal to take root in your life.</strong></p> <p><strong>Infused with (and more):</strong><br></p> <ul> <li> <strong>Wild Rose &amp; Rosa Damascena</strong> for heart-healing, resilience, and renewal<br> </li> <li> <strong>Cedarwood &amp; Black Spruce</strong> for stability, protection, and unwavering strength </li> <li> <strong>Hyssop &amp; Spikenard</strong> for deep cleansing, nervous system restoration, and grounding<br> </li> <li> <strong>Vetiver</strong> for rooting into inner strength and cultivating emotional steadiness </li> </ul> <p>Includes the <strong>Anointed Rose Ritual</strong>, <strong>a </strong><strong>guided audio experience</strong> with <strong>breathwork, tapping, and anointing prayers</strong> to bring deep healing and renewal into your life.</p> <p><b>How It Works:<br></b>After purchasing, you will receive an <b>email with instant access </b>to your guided <b>Anointed Rose Ritual audio file, </b>so you can begin your sacred practice right away.<br></p>",
+   "d": "<p><strong>1 oz / 30 ml | Anointing Prayer Oil Guided Ritual Audio</strong></p> <p>Find <strong>healing, renewal, and deep replenishment</strong> with the <strong>Restoration Anointing Prayer</strong> <strong>Oil</strong>, blended with <strong>pure Holy Land olive oil</strong> and botanicals known for their <strong>grounding</strong>, <strong>strengthening, and restorative properties</strong>.</p> <p>Inspired by <strong>Leah, the Matriarch of Restoration</strong>, this blend supports you in <strong>releasing heaviness, reclaiming your wholeness, and allowing deep renewal to take root in your life.</strong></p>",
    "p": 48,
    "q": 5,
    "kind": "goods",
-   "acc": [],
+   "acc": [
+    [
+     "The Story of Leah",
+     "<p><em>“This time I will praise the Lord.”</em> Genesis 29:35</p><p>Leah was the sister Jacob did not choose. She bore children, and she named them prayers. The first three names rose from pain, each one naming what was missing. Then she named her fourth son Judah, saying, <em>This time I will praise the Lord.</em> Her circumstances may have stayed the same. Leah had found her way to a ground that no longer depended on being chosen.</p><p>From Judah’s line came King David. Her endurance was the soil that inheritance grew from.</p><p>Restoration is for the woman who is rebuilding, day by day, prayer by prayer. It smells like the earth after rain, like roots and resilience.</p>"
+    ],
+    [
+     "Prayer & Ritual",
+     "<p><b>Feet anointing.</b> Your feet have carried you through this day and all the days before it. Warm the oil in your palms and work it into your soles with slow, firm pressure, through the arches, the heels and the toes. Smooth it around your ankles. Rest your hands over your heart, take a breath, and let go.</p><p><em>“I am still here, and that is enough for today. I release what I have been carrying that is not mine to carry. I receive the strength that comes from having continued. Root me, God. Hold what I cannot hold. And let whatever is growing in the hidden places of this season come to its fullness in your time.”</em></p>"
+    ],
+    [
+     "What’s Inside",
+     "<p>A base of olive oil from the Holy Land, infused with these botanicals and more:</p><ul> <li> <strong>Wild Rose &amp; Rosa Damascena</strong> for heart-healing, resilience, and renewal<br> </li> <li> <strong>Cedarwood &amp; Black Spruce</strong> for stability, protection, and unwavering strength </li> <li> <strong>Hyssop &amp; Spikenard</strong> for deep cleansing, nervous system restoration, and grounding<br> </li> <li> <strong>Vetiver</strong> for rooting into inner strength and cultivating emotional steadiness </li> </ul>"
+    ],
+    [
+     "Your Guided Audio",
+     "<p>Includes the <strong>Anointed Rose Ritual</strong>, <strong>a </strong><strong>guided audio experience</strong> with <strong>breathwork, tapping, and anointing prayers</strong> to bring deep healing and renewal into your life.</p><p>Your audio opens right after you pay, and the link is in your email receipt, so you can begin before your oil arrives.</p>"
+    ]
+   ],
    "needs": true,
    "img": [
     {
@@ -245,11 +323,28 @@
   {
    "h": "anointed-rose-ritual-oil-audio-grace",
    "t": "Grace: Anointing Prayer Oil + Audio",
-   "d": "<p><strong>1 oz / 30 ml | Anointing Prayer Oil Guided Ritual Audio</strong></p> <p>Embody <strong>grace, self-love, and radiant beauty</strong>with the <strong>Grace Anointing Prayer Oil</strong>, crafted with pure <strong>Holy Land olive oil</strong> and botanicals known for their ability to <strong>nurture self-love, confidence, and divine feminine energy.</strong></p> <p>Inspired by <strong>Rachel, the Matriarch of Grace,</strong> this blend invites you to honor your <strong>own radiance, embrace your natural elegance, and cultivate the beauty that flows from within.</strong></p> <p>Infused with (and more):<br></p> <ul> <li> <strong>Wild Rose &amp; Rosa Damascena</strong> for heart-centered self-love and emotional grace </li> <li> <strong>Jasmine &amp; Vanilla</strong> for warmth, sensuality, and divine feminine presence<br> </li> <li> <strong>Bergamot &amp; Cistus</strong> for joyful radiance, harmony, and emotional lightness </li> <li> <strong>Galbanum</strong> for spiritual alignment and connection to divine beauty </li> </ul> <p>Includes the<strong> Anointed Rose Ritual </strong>, <strong>a </strong><strong>guided audio experience with breathwork, tapping, and anointing prayers</strong> to align with your sacred beauty and inner radiance.</p> <p><b>How It Works:<br></b>After purchasing, you will receive an <b>email with instant access </b>to your guided 20-minute<b> Anointed Rose Ritual audio file, </b>so you can begin your sacred practice right away.</p>",
+   "d": "<p><strong>1 oz / 30 ml | Anointing Prayer Oil Guided Ritual Audio</strong></p> <p>Embody <strong>grace, self-love, and radiant beauty</strong> with the <strong>Grace Anointing Prayer Oil</strong>, crafted with pure <strong>Holy Land olive oil</strong> and botanicals known for their ability to <strong>nurture self-love, confidence, and divine feminine energy.</strong></p> <p>Inspired by <strong>Rachel, the Matriarch of Grace,</strong> this blend invites you to honor your <strong>own radiance, embrace your natural elegance, and cultivate the beauty that flows from within.</strong></p>",
    "p": 48,
    "q": 5,
    "kind": "goods",
-   "acc": [],
+   "acc": [
+    [
+     "The Story of Rachel",
+     "<p><em>“They seemed to him but a few days, for the love he had for her.”</em> Genesis 29:20</p><p>Rachel was loved extravagantly, and she suffered extravagantly, and both are true at once. She was seen, she was wanted, and then came the years of longing for a child while her own arms stayed empty. She loved fiercely, grieved honestly, and wanted without apology.</p><p>Grace is the quality of a heart that stays open through longing and grief. It is the willingness, even in the hardest seasons, to let your heart stay soft.</p><p>This oil is built around rose, whose petals unfold in circles outward from the center.</p>"
+    ],
+    [
+     "Prayer & Ritual",
+     "<p><b>Heart anointing.</b> Use it at whatever moment your heart most needs tending. Warm the oil slowly in your palms. Touch it to your heart and rest both hands there, warm and still. Then anoint your throat, for what has been held in silence, and your wrists, so the scent of rose travels with you.</p><p><em>“I soften. What I have been holding tightly, I release into your hands. Where I have closed in protection, help me open in trust. Let my heart stay capable of love, of grief, of the full range of what it means to feel. I receive your grace, and I ask to pass it on.”</em></p>"
+    ],
+    [
+     "What’s Inside",
+     "<p>A base of olive oil from the Holy Land, infused with these botanicals and more:</p><ul> <li> <strong>Wild Rose &amp; Rosa Damascena</strong> for heart-centered self-love and emotional grace </li> <li> <strong>Jasmine &amp; Vanilla</strong> for warmth, sensuality, and divine feminine presence<br> </li> <li> <strong>Bergamot &amp; Cistus</strong> for joyful radiance, harmony, and emotional lightness </li> <li> <strong>Galbanum</strong> for spiritual alignment and connection to divine beauty </li> </ul>"
+    ],
+    [
+     "Your Guided Audio",
+     "<p>Includes the<strong> Anointed Rose Ritual </strong>, <strong>a </strong><strong>guided audio experience with breathwork, tapping, and anointing prayers</strong> to align with your sacred beauty and inner radiance.</p><p>Your audio opens right after you pay, and the link is in your email receipt, so you can begin before your oil arrives.</p>"
+    ]
+   ],
    "needs": true,
    "img": [
     {
@@ -267,11 +362,28 @@
   {
    "h": "anointed-rose-ritual-oil-audio-intuition",
    "t": "Intuition: Anointing Prayer Oil + Audio",
-   "d": "<p><strong>1 oz / 30 ml | Anointing Prayer Oil Guided Ritual Audio</strong></p> <p>Awaken <strong>inner wisdom, clarity, and divine guidance</strong> with the <strong>Intuition Anointing Prayer Oil</strong>, crafted with pure Holy Land olive oil and sacred botanicals known for their ability to enhance spiritual perception and insight.</p> <p>Inspired by <strong>Rebecca, the Matriarch of Intuition</strong>, this blend helps you <strong>trust your inner knowing, sharpen your discernment, and align with divine wisdom</strong>.</p> <p>Infused With (and more):</p> <ul> <li> <strong>Wild Rose &amp; Rosa Damascena</strong> for heart-centered clarity and divine attunement<br> </li> <li> <strong>Lavender &amp; Geranium</strong> for emotional balance, deep receptivity, and peace<br> </li> <li> <strong>Cypress &amp; Neroli</strong> for mental sharpness, purification, and divine alignment<br> </li> <li> <strong>Lemon</strong> for clearing distractions and awakening intuitive awareness </li> </ul> <p>Includes the <strong>Anointed Rose Ritual </strong>, <strong>a </strong><strong>guided audio experience with breathwork, tapping, and anointing prayers</strong> to strengthen intuition and open the heart to spiritual guidance.</p> <p><b>How It Works:<br></b>After purchasing, you will receive an <b>email with instant access </b>to your guided 20-minute<b> Anointed Rose Ritual audio file, </b>so you can begin your sacred practice right away.<br></p>",
+   "d": "<p><strong>1 oz / 30 ml | Anointing Prayer Oil Guided Ritual Audio</strong></p> <p>Awaken <strong>inner wisdom, clarity, and divine guidance</strong> with the <strong>Intuition Anointing Prayer Oil</strong>, crafted with pure Holy Land olive oil and sacred botanicals known for their ability to enhance spiritual perception and insight.</p> <p>Inspired by <strong>Rebecca, the Matriarch of Intuition</strong>, this blend helps you <strong>trust your inner knowing, sharpen your discernment, and align with divine wisdom</strong>.</p>",
    "p": 48,
    "q": 5,
    "kind": "goods",
-   "acc": [],
+   "acc": [
+    [
+     "The Story of Rebecca",
+     "<p><em>“I will go.”</em> Genesis 24:58</p><p>She was at the well when the servant arrived, her water jar on her shoulder, and when he asked for a sip, she gave him more than he asked for.</p><p>Later, when she was asked to leave for a country she had never seen, her family wanted her to wait ten days. Rebecca, who had not hesitated at the well, did not hesitate now. She said, <em>I will go.</em> She trusted something that had spoken to her before she had words for it.</p><p>Intuition is for the woman who is learning, or relearning, to trust what she already senses.</p>"
+    ],
+    [
+     "Prayer & Ritual",
+     "<p><b>Evening third eye anointing.</b> Warm the oil in your palms and let the scent open space in your mind, like a window thrown wide. Touch it to your third eye, just above your brows, and pause for a breath. Then anoint your temples, where your mind holds its tension, and your heart.</p><p><em>“I trust what I know before I can explain it. Clear my vision, God. Help me hear the still, small voice beneath the noise of this day. What I sense, let me trust. Where my spirit leans, let me follow, without waiting for permission I do not need.”</em></p>"
+    ],
+    [
+     "What’s Inside",
+     "<p>A base of olive oil from the Holy Land, infused with these botanicals and more:</p><ul> <li> <strong>Wild Rose &amp; Rosa Damascena</strong> for heart-centered clarity and divine attunement<br> </li> <li> <strong>Lavender &amp; Geranium</strong> for emotional balance, deep receptivity, and peace<br> </li> <li> <strong>Cypress &amp; Neroli</strong> for mental sharpness, purification, and divine alignment<br> </li> <li> <strong>Lemon</strong> for clearing distractions and awakening intuitive awareness </li> </ul>"
+    ],
+    [
+     "Your Guided Audio",
+     "<p>Includes the <strong>Anointed Rose Ritual </strong>, <strong>a </strong><strong>guided audio experience with breathwork, tapping, and anointing prayers</strong> to strengthen intuition and open the heart to spiritual guidance.</p><p>Your audio opens right after you pay, and the link is in your email receipt, so you can begin before your oil arrives.</p>"
+    ]
+   ],
    "needs": true,
    "img": [
     {
@@ -289,11 +401,28 @@
   {
    "h": "anointed-rose-ritual-oil-audio-devotion",
    "t": "Devotion: Anointing Prayer Oil + Audio",
-   "d": "<p><strong>1 oz / 30 ml | Anointing Prayer Oil Guided Ritual Audio</strong></p> <p>Cultivate <strong>faith, surrender, and divine trus</strong>t with the <strong>Devotion Anointing Prayer Oil</strong>, a sacred blend infused with <strong>pure olive oil from the Holy Land</strong>, carrying the <strong>blessings of ancient lands and spiritual wisdom</strong>.</p> <p>Inspired by <strong>Sarah, the Matriarch of Devotion</strong>, this anointing oil is crafted to help you <strong>anchor into faith even in uncertainty, trust divine timing, and embrace deep stillness and prayer</strong>.</p> <p>Infused With (and more):</p> <ul> <li> <strong>Wild Rose &amp; Rosa Damascena</strong> for heart-healing, love, and deep spiritual connection </li> <li> <strong>Frankincense &amp; Myrrh</strong> for prayer, reverence, and divine trust<br> </li> <li> <strong>Cinnamon Cassia</strong> for warmth, sacred fire, and spiritual activation<br> </li> <li> <strong>Buddha Wood &amp; Oud</strong> for grounding, depth, and a soul-anchoring presence </li> </ul> <p>Includes the <strong>Anointed Rose Ritual</strong>, <strong>a </strong><strong>guided audio experience with breathwork, tapping, and anointing prayers</strong> to deepen your connection to faith and devotion.</p> <p><b>How It Works:<br></b>After purchasing, you will receive an <b>email with instant access </b>to your guided 20-minute<b> Anointed Rose Ritual audio file, </b>so you can begin your sacred practice right away.</p>",
+   "d": "<p><strong>1 oz / 30 ml | Anointing Prayer Oil Guided Ritual Audio</strong></p> <p>Cultivate <strong>faith, surrender, and divine trus</strong>t with the <strong>Devotion Anointing Prayer Oil</strong>, a sacred blend infused with <strong>pure olive oil from the Holy Land</strong>, carrying the <strong>blessings of ancient lands and spiritual wisdom</strong>.</p> <p>Inspired by <strong>Sarah, the Matriarch of Devotion</strong>, this anointing oil is crafted to help you <strong>anchor into faith even in uncertainty, trust divine timing, and embrace deep stillness and prayer</strong>.</p>",
    "p": 48,
    "q": 5,
    "kind": "goods",
-   "acc": [],
+   "acc": [
+    [
+     "The Story of Sarah",
+     "<p><em>“Is anything too hard for the Lord?”</em> Genesis 18:14</p><p>Sarah laughed. It is one of the most human moments in all of Genesis, and one of the most tender. She had been faithful through decades of waiting, carrying a promise for longer than most of us will wait for anything. When she heard she would bear a child within the year, she gave the laugh of a woman whose hope has been put off so long that her body has forgotten how to receive it.</p><p>A year later she was holding her son, and she laughed again. This time the sound was entirely different. She named him Isaac, which means laughter.</p><p>Devotion is for the woman who keeps showing up through the long stretches when nothing seems to be happening, and who is still, somehow, here.</p>"
+    ],
+    [
+     "Prayer & Ritual",
+     "<p><b>Morning crown anointing.</b> Warm the oil slowly between your palms and let the scent rise. Touch it to the crown of your head and receive for a breath before you give. Then anoint your forehead for clear sight, your heart for courage, and your wrists, where the fragrance will rise again through the morning.</p><p><em>“I choose to remain. In the silence and in the speaking, in the abundance and in the waiting, I remain. God, meet me in the ordinary hours of this day. Let my faithfulness be enough, even when I cannot feel it. Lead me where I cannot yet see.”</em></p>"
+    ],
+    [
+     "What’s Inside",
+     "<p>A base of olive oil from the Holy Land, infused with these botanicals and more:</p><ul> <li> <strong>Wild Rose &amp; Rosa Damascena</strong> for heart-healing, love, and deep spiritual connection </li> <li> <strong>Frankincense &amp; Myrrh</strong> for prayer, reverence, and divine trust<br> </li> <li> <strong>Cinnamon Cassia</strong> for warmth, sacred fire, and spiritual activation<br> </li> <li> <strong>Buddha Wood &amp; Oud</strong> for grounding, depth, and a soul-anchoring presence </li> </ul>"
+    ],
+    [
+     "Your Guided Audio",
+     "<p>Includes the <strong>Anointed Rose Ritual</strong>, <strong>a </strong><strong>guided audio experience with breathwork, tapping, and anointing prayers</strong> to deepen your connection to faith and devotion.</p><p>Your audio opens right after you pay, and the link is in your email receipt, so you can begin before your oil arrives.</p>"
+    ]
+   ],
    "needs": true,
    "img": [
     {
@@ -432,7 +561,20 @@
    "p": 144.0,
    "q": 20,
    "kind": "goods",
-   "acc": [],
+   "acc": [
+    [
+     "The Story",
+     "<h3>Blessing, for morning</h3><p>Rooted in ancient biblical tradition and reborn for the modern sacred woman, <em>Blessing</em> carries the spirit of holy anointing into your daily life. In Scripture, oils were used to consecrate, heal, and mark the chosen. Today, we reclaim this art of self-anointing not to be chosen, but to remember we already are.</p><p>This oil was created as a morning offering... a way to awaken your senses, center your nervous system, and infuse your day with light, beauty, and divine connection. It invites you to honor your body as temple, and your every breath as holy.</p><h3>Nectar, for midday</h3><p><strong>NECTAR</strong> is a sacred intimacy oil inspired by the divine sensuality found in <em>Song of Songs</em>... a fragrant blend for the feminine body, crafted to awaken love, soften the heart, and return you to the holiness of your own skin.</p><p>At the heart of NECTAR is the anointing flower of Rose, entwined with warming Cardamom and sacred Sandalwood. These botanicals are carried in a silken base of Camellia, Moringa and Jojoba oils each chosen for their ability to nourish, protect, and honor the delicate terrain of the yoni and heart space.</p><p>This is your sacred invitation to turn touch into prayer and pleasure into presence. Whether used in self-pleasure, sensual massage, or shared devotion, NECTAR reminds you that your body is a garden, your love is divine, and your desire is a holy flame.</p><p><em>\"I am a garden enclosed, a locked garden, a sealed fountain.\"</em><br><em>Song of Songs 4:12</em></p><h3>Temple, for evening</h3><p>A veil of midnight blooms and sacred resins, <strong>Temple </strong>is a sensual anointing oil for your most intimate evening rituals. At its heart lies <em>Blue Lotus</em>, the ancient flower of dream and devotion, known to open the crown and invite higher states of awareness.</p><p>Layered with <em>Sacred Frankincense</em>, <em>Vetiver</em>, and <em>Sandalwood</em>, Temple grounds your body while lifting your spirit. It is an oil of quiet reverence perfect for slow evenings, whispered prayers, and slipping between the veils of seen and unseen.</p><p><strong>Temple </strong>honors your body as the altar. Anoint your pulse points before rest, reflection, or intimacy. Let this ritual be your invitation to soften, surrender, and receive.</p>"
+    ],
+    [
+     "Prayer & Ritual",
+     "<h3>Blessing, for morning</h3><p><em>“I rise anointed by joy.<br>Rooted in Your presence,<br>bathed in Your light,<br>and open to divine blessing.”<br></em>Roll onto pulse points, heart, or crown. Inhale deeply. Speak the prayer. Let the scent become your daily reminder that you are blessed, beloved, and beautifully held.</p><h3>Nectar, for midday</h3><p><em>“I am the nectar of love... sacred, soft, and sovereign.”</em></p><p>Anoint your inner thighs, lower belly, heart, and pulse points with intention. Inhale deeply. Let your breath become slow and reverent. Speak the prayer aloud or within.</p><p>Use NECTAR as part of your sensual ritual, self-pleasure practice, or shared intimacy. Let it guide you back to your body as temple, your touch as blessing.</p><p><strong>Optional Prayer for Intimacy:</strong><br><em>I open to divine union.<br>I welcome sacred touch.<br>My body is a garden,<br>my pleasure, a form of praise.</em></p><p>Let this anointing be your return to wholeness. </p><h3>Temple, for evening</h3><p><em>“I rest anointed by peace.<br>Drawn into Your mystery,<br>cradled in Your presence,<br>and open to sacred stillness.”</em></p><p>Drop onto pulse points, heart, or crown. Inhale deeply. Speak the prayer. Let the scent become your evening invitation to surrender, soften, and return to the sanctuary within.</p>"
+    ],
+    [
+     "Ingredients",
+     "<h3>Blessing, for morning</h3><p><strong>Ingredients:</strong> Olive Oil – Holy Land-sourced (<em>Olea Europaea Fruit Oil</em>), Moringa Oil (<em>Moringa Oleifera Seed Oil</em>), Yuzu (<em>Citrus Junos Peel Oil</em>), Lemon Verbena (<em>Lippia Citriodora Leaf Oil</em>), Sacred Frankincense (<em>Boswellia Sacra Oil</em>), Cistus / Rock Rose (<em>Cistus Ladaniferus Oil</em>), Cypress (<em>Cupressus Sempervirens Oil</em>), Sandalwood (<em>Santalum Album Oil</em>), Cedarwood (<em>Cedrus Atlantica Bark Oil</em>), Vitamin E (<em>Tocopherol</em>).</p><h3>Nectar, for midday</h3><p><strong>Ingredients:</strong> Jojoba Oil (Simmondsia Chinensis Seed Oil), Camellia Oil (Camellia Oleifera Seed Oil), Moringa Oil (Moringa Oleifera Seed Oil), Rose Absolute or Rose Otto (Rosa Damascena Flower Extract), Cardamom (Elettaria Cardamomum Seed Oil), Sandalwood (Santalum Album Oil), Vitamin E (Tocopherol).</p><h3>Temple, for evening</h3><p><strong>Ingredients:</strong> Moringa Oil (Moringa Oleifera Seed Oil), Blue Lotus Absolute (Nymphaea Caerulea Flower Extract), Sacred Frankincense (Boswellia Sacra Oil), Blue Tansy (Tanacetum Annuum Oil), Vetiver (Vetiveria Zizanoides Root Oil), Sandalwood (Santalum Album Oil), Sweet Orange (Citrus Sinensis Oil), Bergamot (Citrus Aurantium Bergamia Peel Oil), Vitamin E (Tocopherol).</p>"
+    ]
+   ],
    "needs": false,
    "img": [
     {
