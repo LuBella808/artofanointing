@@ -2,10 +2,10 @@
 // To switch someone off, set "off": true in her file (or refund her in Stripe).
 const crypto=require('crypto'),blob=require('@vercel/blob'),{auth}=require('./audio-store.js');
 const opt=()=>{const a=auth();if(!a)throw Error('storage not connected');return{...a,access:'private'}};
-const stripe=async(path,body)=>{const key=process.env.STRIPE_SECRET_KEY;if(!key)throw Error('Stripe key missing');
+const stripe=async(path,body,version)=>{const key=process.env.STRIPE_SECRET_KEY;if(!key)throw Error('Stripe key missing');
 // A live key only works on the live site, so a test site can never charge a real card.
 if(process.env.VERCEL_ENV!=='production'&&!/^(sk|rk)_test_/.test(key))throw Error('test site needs a Stripe test key');
-const r=await fetch('https://api.stripe.com/v1/'+path,{method:body?'POST':'GET',headers:{Authorization:'Bearer '+key,...(body?{'Content-Type':'application/x-www-form-urlencoded'}:{})},body:body?new URLSearchParams(body):undefined}),j=await r.json();if(!r.ok)throw Error('Stripe: '+(j.error?.message||r.status).replace(/sk_\w+/g,'[key]'));return j};
+const r=await fetch('https://api.stripe.com/v1/'+path,{method:body?'POST':'GET',headers:{Authorization:'Bearer '+key,...(version?{'Stripe-Version':version}:{}),...(body?{'Content-Type':'application/x-www-form-urlencoded'}:{})},body:body?new URLSearchParams(body):undefined}),j=await r.json();if(!r.ok)throw Error('Stripe: '+(j.error?.message||r.status).replace(/sk_\w+/g,'[key]'));return j};
 const read=async p=>{const r=await blob.get(p,{...opt(),useCache:false});return r?.stream?JSON.parse(await new Response(r.stream).text()):null};
 const write=(p,o,over)=>blob.put(p,JSON.stringify(o),{...opt(),contentType:'application/json',addRandomSuffix:false,allowOverwrite:over});
 const paid=s=>s.metadata?.show==='course'&&s.status==='complete'&&(s.payment_status==='paid'||s.payment_status==='no_payment_required');
