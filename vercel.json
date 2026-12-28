@@ -134,6 +134,16 @@
       "source": "/products/soulfully-mama-t-shirt-retro-organic-cotton-tee-for-heart-led-moms-soft-groovy-gift-for-soulful-free-spirited-moms",
       "destination": "/products/soulfully-mama-tee",
       "permanent": false
+    },
+    {
+      "source": "/collections/:c/products/:h",
+      "destination": "/products/:h",
+      "permanent": false
+    },
+    {
+      "source": "/collections/matriarch-anointing-blends",
+      "destination": "/collections/anointing-oils",
+      "permanent": false
     }
   ],
   "rewrites": [
