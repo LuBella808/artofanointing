@@ -33,3 +33,9 @@ const why=new URLSearchParams(location.search).get('checkout');if(why){$('dialog
 
 // Homepage music: nothing loads from YouTube until someone presses play.
 {const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],song=$('#music .screen');if(song)$$('#music [data-yt]').forEach(b=>b.onclick=()=>{const id=b.dataset.yt,row=$('#music ol [data-yt="'+id+'"]');$$('#music ol button').forEach(x=>x===row?x.setAttribute('aria-current','true'):x.removeAttribute('aria-current'));song.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="'+row.querySelector('span').textContent+'" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';if(innerWidth<900)song.scrollIntoView({block:'center'})});}
+
+// Homepage hero: about 8 seconds of the silk dance, then the olive tree clip, and around again
+{const b=document.querySelector('.hero .two'),a=b&&b.previousElementSibling;if(b&&!matchMedia('(prefers-reduced-motion:reduce)').matches){let t=0,last=0;
+a.addEventListener('timeupdate',()=>{const d=a.currentTime-last;last=a.currentTime;if(b.classList.contains('on'))return;if(d>0&&d<1)t+=d;if(t>3&&!b.src)b.src=b.dataset.b+(innerWidth<800?'-sd.mp4':'-hd.mp4'),b.preload='auto';if(t>8&&b.readyState>3){t=0;b.currentTime=0;b.play().then(()=>b.classList.add('on')).catch(()=>{})}});
+b.addEventListener('timeupdate',()=>{if(b.duration-b.currentTime<1.5)b.classList.remove('on')});
+new IntersectionObserver(([e])=>{if(!b.classList.contains('on'))return;e.isIntersecting?b.play().catch(()=>{}):b.pause()}).observe(b)}}

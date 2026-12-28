@@ -106,3 +106,6 @@ footer .soc{display:flex;gap:6px;margin:26px 0 10px -10px}footer .soc a{width:44
 @supports(animation-timeline:view()){@media(min-width:761px) and (prefers-reduced-motion:no-preference){.gold{overflow:visible}.gold img{animation:settle linear both;animation-timeline:view();animation-range:entry 20% cover 52%}}}
 @keyframes settle{from{transform:scale(1)}to{transform:scale(.76)}}
 @media(max-width:760px){.gold{height:46vh}}
+
+/* Homepage hero: the silk dance crossfades with the olive tree clip */
+.hero .two{opacity:0;transition:opacity 1.4s ease}.hero .two.on{opacity:1}

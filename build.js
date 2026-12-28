@@ -37,7 +37,7 @@ const MUSIC=false;
 // Songs from the Anointed Rituals YouTube channel: video code, title, length. The first one shows on the homepage.
 const SONGS=[['NqbMp4jhTao','You Have Been So Good to Me','3:12'],['IZk9U4Uyeco','Perfect Peace','1:48'],['vhckpFnw0P0','Sound of Your Name','3:56'],['g5vKNP0dLFk','Abide with Me','4:24'],['ssrpz-tfioI','My Heart Belongs to You','3:50']],still=v=>img('https://i.ytimg.com/vi/'+v+'/maxresdefault.jpg',1280);
 const trinity=by('the-anointing-trinity');
-page('/','Anointed Rituals',`<section class="hero">${clip(VT,'Lucinda moving with a teal silk scarf among temple columns')}<div class="w"><h1>You Are the Temple.</h1><p>Botanical perfume oils and sacred skincare to sanctify your daily life as holy ground.</p><a class="btn white" href="/collections/all">Explore your Rituals</a></div></section>
+page('/','Anointed Rituals',`<section class="hero">${clip(VT,'Lucinda moving with a teal silk scarf among temple columns')}<video class="two" data-b="/media/hero-blue" muted playsinline preload="none" aria-hidden="true"></video><div class="w"><h1>You Are the Temple.</h1><p>Botanical perfume oils and sacred skincare to sanctify your daily life as holy ground.</p><a class="btn white" href="/collections/all">Explore your Rituals</a></div></section>
 <section class="s c"><div class="w n"><p class="eye" style="margin-bottom:18px">Scent as prayer. Ritual as return.</p><h2>Small-batch oils created in faith-based reverence, where scent becomes <em>sanctuary.</em></h2></div></section>
 <div class="gold"><img src="${img(F('Skincare_Fillers_40.png'),1900)}" alt="Golden botanical oil with tiny bubbles" loading="lazy"></div>
 <section class="duo"><div class="w">${(()=>{const R=[
