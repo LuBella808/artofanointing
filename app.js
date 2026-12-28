@@ -28,3 +28,6 @@ draw();
 if(location.pathname==='/thanks'){S.bag=[];save()}
 const why=new URLSearchParams(location.search).get('checkout');if(why){$('dialog').showModal();const p=$('#baderr');if(p){p.hidden=false;p.textContent=why.startsWith('stock-')?'Someone else just picked up part of your order. Please lower the amount or remove it, then try again.':why==='back'?'':'Checkout is taking a moment. Please try again.';p.hidden=!p.textContent}history.replaceState(null,'',location.pathname)}}
 
+
+// Homepage music: nothing loads from YouTube until someone presses play.
+{const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],song=$('#music .screen');if(song)$$('#music [data-yt]').forEach(b=>b.onclick=()=>{const id=b.dataset.yt,row=$('#music ol [data-yt="'+id+'"]');$$('#music ol button').forEach(x=>x===row?x.setAttribute('aria-current','true'):x.removeAttribute('aria-current'));song.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="'+row.querySelector('span').textContent+'" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';if(innerWidth<900)song.scrollIntoView({block:'center'})});}
