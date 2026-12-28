@@ -109,3 +109,4 @@ footer .soc{display:flex;gap:6px;margin:26px 0 10px -10px}footer .soc a{width:44
 
 /* Homepage hero: the silk dance crossfades with the olive tree clip */
 .hero .two{opacity:0;transition:opacity 1.4s ease}.hero .two.on{opacity:1}
+.hero video.two{margin:0}
