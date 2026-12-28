@@ -93,8 +93,8 @@ if(process.env.VERCEL_ENV!=='production')for(const[i,show]of['course','anointed'
 })();
 // Photos and videos live in our own private storage as one bundle (shop/photos.tar). Vercel keeps a copy between builds.
 // OLD_SHOP: when true, anything missing is copied from Shopify once and added to the bundle. When false, Shopify is never contacted.
-const OLD_SHOP=true;
-(async()=>{if(process.env.SKIP_IMAGES)return console.log('images',jobs.size,'missing',jobs.size);const{execFileSync:x}=require('child_process'),K='node_modules/.cache/shop-photos',B='shop/photos.tar',blob=require('@vercel/blob'),au=require('./audio-store.js').auth();fs.mkdirSync(K,{recursive:true});
+const OLD_SHOP=false;
+(async()=>{if(process.env.SKIP_IMAGES)return console.log('images',jobs.size,'missing',jobs.size);const{execFileSync:x}=require('child_process'),K='node_modules/.cache/photos',B='shop/photos.tar',blob=require('@vercel/blob'),au=require('./audio-store.js').auth();fs.mkdirSync(K,{recursive:true});
 const want=[...[...jobs].map(([k,d])=>{const[u,w]=k.split('|');return[path.basename(d),u+(u.includes('?')?'&':'?')+'width='+w,'dist'+d]}),...[...vjobs].map(([n,u])=>[n,u,'dist/media/'+n])],gone=()=>want.filter(a=>!fs.existsSync(K+'/'+a[0]));
 if(gone().length&&au)try{const r=await blob.get(B,{...au,access:'private'});if(r?.stream){await require('stream/promises').pipeline(require('stream').Readable.fromWeb(r.stream),fs.createWriteStream('/tmp/p.tar'));x('tar',['-xf','/tmp/p.tar','-C',K]);console.log('photo bundle opened')}}catch(e){console.log('photo bundle:',e.message)}
 const need=gone();let added=0;if(OLD_SHOP){const q=[...need];await Promise.all(Array.from({length:10},async()=>{for(let a;a=q.pop();)try{const r=await fetch(a[1],{headers:{accept:'image/jpeg,image/png,video/mp4'}});if(!r.ok)throw Error(r.status);const b=Buffer.from(await r.arrayBuffer());if(b.length<200)throw Error('empty');fs.writeFileSync(K+'/'+a[0],b);added++}catch(e){console.log('MISSING',a[1],e.message)}}))}
