@@ -139,11 +139,6 @@
       "source": "/collections/:c/products/:h",
       "destination": "/products/:h",
       "permanent": false
-    },
-    {
-      "source": "/collections/matriarch-anointing-blends",
-      "destination": "/collections/anointing-oils",
-      "permanent": false
     }
   ],
   "rewrites": [
