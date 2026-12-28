@@ -69,5 +69,5 @@ nav ul{border:0;left:-15px;min-width:190px;padding:8px 17px 12px;font-size:14px}
 .up{display:block;font-weight:400;font-size:15px;color:#8c2f2f;margin-top:3px}
 .rn{margin:10px 0 0;max-width:60ch}
 .rc .rt{width:100%}.ro{display:inline-block;padding:12px 0;text-decoration:underline;text-underline-offset:4px;font-size:15px}
-.quiet .bar,.quiet header nav,.quiet header .menu,.quiet header .icons,.quiet footer .cols,.quiet footer .big{display:none}.quiet header{position:static;border:0}.quiet header .w{display:flex;justify-content:center;padding-block:16px}.quiet footer .w{padding-block:0}
+.quiet .bar,.quiet header nav,.quiet header .menu,.quiet header .icons{display:none}.quiet header{position:static;border:0}.quiet header .w{display:flex;justify-content:center;padding-block:16px}
 .hello span{display:block;margin-top:4px}
