@@ -139,6 +139,11 @@
       "source": "/collections/:c/products/:h",
       "destination": "/products/:h",
       "permanent": false
+    },
+    {
+      "source": "/collections/:c((?!(?:all|anointing-oils|botanical-perfumes|botanical-skincare|matriarch-anointing-blends|ritual-bath|t-shirts)$)[^/]+)",
+      "destination": "/collections/all",
+      "permanent": false
     }
   ],
   "rewrites": [
