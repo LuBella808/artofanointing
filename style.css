@@ -116,3 +116,4 @@ footer .soc{display:flex;gap:6px;margin:26px 0 10px -10px}footer .soc a{width:44
 .rate{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:2px}.rate label{position:relative;cursor:pointer;font-size:34px;line-height:1.2;color:#cfc3b1;padding:0 4px}.rate input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.rate label:has(input:checked),.rate label:has(input:checked)~label,.rate label:hover,.rate label:hover~label{color:#8d5c1f}.rate label:has(:focus-visible){outline:3px solid #509db3;outline-offset:2px}
 .rv{border-top:1px solid #0003;padding:24px 0;display:grid;gap:12px}.rv blockquote{margin:0;white-space:pre-line;overflow-wrap:anywhere}.rv img{width:180px}.rv p{margin:0}.rv .do{display:flex;flex-wrap:wrap;gap:10px}
 [data-words][hidden]+.s{padding-top:0}[data-words=""][hidden]+.s{padding-top:clamp(50px,6.5vw,96px)}
+.ep.today{background:var(--sand)}
