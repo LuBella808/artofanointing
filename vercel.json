@@ -20,5 +20,167 @@
     }
    ]
   }
+ ],
+ "redirects": [
+  {
+   "source": "/pages/originals",
+   "destination": "/collections/originals",
+   "permanent": false
+  },
+  {
+   "source": "/collections/the-light-that-meets-us",
+   "destination": "/collections/originals",
+   "permanent": false
+  },
+  {
+   "source": "/collections/eyes-on-heaven-series",
+   "destination": "/collections/originals",
+   "permanent": false
+  },
+  {
+   "source": "/collections/florals",
+   "destination": "/collections/originals",
+   "permanent": false
+  },
+  {
+   "source": "/collections/frontpage",
+   "destination": "/collections/originals",
+   "permanent": false
+  },
+  {
+   "source": "/collections/all",
+   "destination": "/collections/originals",
+   "permanent": false
+  },
+  {
+   "source": "/collections",
+   "destination": "/collections/originals",
+   "permanent": false
+  },
+  {
+   "source": "/pages/shop-products",
+   "destination": "/collections/fine-art-prints",
+   "permanent": false
+  },
+  {
+   "source": "/pages/multidimensional-art",
+   "destination": "/pages/about",
+   "permanent": false
+  },
+  {
+   "source": "/pages/contact-1",
+   "destination": "/pages/contact",
+   "permanent": false
+  },
+  {
+   "source": "/pages/join-my-community",
+   "destination": "/community",
+   "permanent": false
+  },
+  {
+   "source": "/circle",
+   "destination": "/community",
+   "permanent": false
+  },
+  {
+   "source": "/products/wild-hearts-no-8-canvas-print-40-x-30",
+   "destination": "/products/wild-hearts-no-8-original-oil-painting",
+   "permanent": false
+  },
+  {
+   "source": "/pages/anointed-rose",
+   "destination": "https://anointedrituals.com/collections/matriarch-anointing-blends",
+   "permanent": false
+  },
+  {
+   "source": "/collections/anointed-rose",
+   "destination": "https://anointedrituals.com/collections/matriarch-anointing-blends",
+   "permanent": false
+  },
+  {
+   "source": "/collections/matriarch-quiz",
+   "destination": "https://anointedrituals.com/collections/matriarch-anointing-blends",
+   "permanent": false
+  },
+  {
+   "source": "/pages/anointed-mama",
+   "destination": "https://anointedrituals.com/collections/t-shirts",
+   "permanent": false
+  },
+  {
+   "source": "/collections/anointed-mama",
+   "destination": "https://anointedrituals.com/collections/t-shirts",
+   "permanent": false
+  },
+  {
+   "source": "/collections/featured-anointed-mama",
+   "destination": "https://anointedrituals.com/collections/t-shirts",
+   "permanent": false
+  },
+  {
+   "source": "/collections/mothers-women",
+   "destination": "https://anointedrituals.com/collections/t-shirts",
+   "permanent": false
+  },
+  {
+   "source": "/collections/baby-tees-onesies",
+   "destination": "https://anointedrituals.com/collections/t-shirts",
+   "permanent": false
+  },
+  {
+   "source": "/collections/kids-youth-tees",
+   "destination": "https://anointedrituals.com/collections/t-shirts",
+   "permanent": false
+  },
+  {
+   "source": "/policies/privacy-policy",
+   "destination": "https://hellolucinda.com/privacy-policy",
+   "permanent": false
+  },
+  {
+   "source": "/policies/:p",
+   "destination": "https://hellolucinda.com/terms-and-conditions",
+   "permanent": false
+  },
+  {
+   "source": "/collections/:c/products/:h",
+   "destination": "/products/:h",
+   "permanent": false
+  },
+  {
+   "source": "/collections/:c/:tag",
+   "destination": "/collections/:c",
+   "permanent": false
+  },
+  {
+   "source": "/blogs/:p*",
+   "destination": "/",
+   "permanent": false
+  },
+  {
+   "source": "/account/:p*",
+   "destination": "/pages/contact",
+   "permanent": false
+  },
+  {
+   "source": "/account",
+   "destination": "/pages/contact",
+   "permanent": false
+  },
+  {
+   "source": "/search",
+   "destination": "/collections/originals",
+   "permanent": false
+  },
+  {
+   "source": "/cart",
+   "destination": "/",
+   "permanent": false
+  },
+  {
+   "source": "/agents.md",
+   "destination": "/",
+   "permanent": false
+  }
  ]
 }
