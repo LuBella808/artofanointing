@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lucinda Rae//Date with Delight//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:date-with-delight-20270105@artofanointing.com
+DTSTAMP:20261229T003000Z
+DTSTART:20270105T200000Z
+DTEND:20270105T213000Z
+SUMMARY:Date with Delight with Lucinda Rae
+LOCATION:Zoom (link in your welcome email)
+DESCRIPTION:A free 90-minute creative retreat on Zoom. Your Zoom link is in
+  your welcome email. Bring paper\, a pen\, any colors you have\, a candle\,
+  and any oil.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Date with Delight in one hour
+END:VALARM
+END:VEVENT
+END:VCALENDAR
