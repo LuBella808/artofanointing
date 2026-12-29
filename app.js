@@ -42,3 +42,6 @@ p.addEventListener('cancel',e=>{e.preventDefault();hide()});
 p.addEventListener('click',e=>{if(e.target===p||e.target.closest('.px,.no'))hide()});
 document.addEventListener('submit',e=>{if(e.target.closest('.kf'))rest(3650)},true);
 if(force)setTimeout(show,2500);else if(!(+ls('lra-pop')>now)){const tick=setInterval(()=>{if(done)return clearInterval(tick);const s=(Date.now()-t0)/1e3,h=document.documentElement;if(s>30||(s>12&&scrollY>(h.scrollHeight-innerHeight)*.5))show()},1000)}}}
+
+/* thank-you page: copy the gift code */
+{const c=document.getElementById('copy');if(c)c.onclick=async()=>{const t=document.getElementById('code');try{await navigator.clipboard.writeText(t.textContent);c.textContent='Copied'}catch{getSelection().selectAllChildren(t);c.textContent='Selected'}setTimeout(()=>c.textContent='Copy',2500)}}
