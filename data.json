@@ -3082,11 +3082,11 @@
    ],
    "needs": false,
    "img": [
-    {"url":"/media/cap-dahlias.jpg","width":1400,"height":1400},{
+    {"url":"/media/cap-tulips.jpg","width":1206,"height":1206},{"url":"/media/cap-dahlias.jpg","width":1400,"height":1400},{
      "url": "https://cdn.shopify.com/s/files/1/0694/3919/3262/files/retro-trucker-hat-white-front-68e02989d54b5.jpg?v=1759521173",
      "width": 2000,
      "height": 2000
-    },{"url":"/media/cap-tulips.jpg","width":1206,"height":1206}
+    }
    ],
    "vars": [
     {
