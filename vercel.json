@@ -3,6 +3,7 @@
   "buildCommand": "node build.js",
   "installCommand": "npm install --no-audit --no-fund",
   "outputDirectory": "dist",
+  "ignoreCommand": "test \"$VERCEL_PROJECT_PRODUCTION_URL\" = lucinda-rae-art.vercel.app",
   "cleanUrls": true,
   "headers": [
     {
