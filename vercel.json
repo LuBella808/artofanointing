@@ -23,6 +23,11 @@
  ],
  "redirects": [
   {
+   "source": "/products/anointed-art-circle",
+   "destination": "/products/anointed-art-club",
+   "permanent": true
+  },
+  {
    "source": "/pages/originals",
    "destination": "/collections/originals",
    "permanent": false
