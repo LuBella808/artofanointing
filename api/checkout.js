@@ -1,6 +1,8 @@
 // Starts Stripe checkout for the cart. Prices come from data.json here, never from the browser.
 const{stripe,soldNow}=require('../stripe.js'),P=require('../data.json').products,SHIP=require('../shipping.json'),crypto=require('crypto');
 const pic=(u,base)=>base+'/img/'+crypto.createHash('sha1').update(u+'|700').digest('hex').slice(0,14)+(/\.png/i.test(u)?'.png':'.jpg');
+// Which Shopify shipping group an item belonged to. Paintings, the Art Club and the 40x30 rose canvas ship free.
+const group=(p,v)=>!p.printful?'free':p.kind==='gift'?(/15 oz/.test(v.t)?'mug15':'mug11'):/canvas/i.test(p.t)?(/36/.test(v.t)?'canvasLarge':'canvas'):'poster';
 module.exports=async(req,res)=>{res.setHeader('Cache-Control','no-store');if(req.method!=='POST')return res.redirect(303,'/');
 let from='/';try{const u=new URL(req.headers.referer||'');if(u.host===(req.headers['x-forwarded-host']||req.headers.host)&&!u.pathname.startsWith('/api'))from=u.pathname}catch{}
 const back=w=>res.redirect(303,from+'?checkout='+w);
@@ -12,12 +14,12 @@ const club=items.some(x=>x.p.kind==='club');if(club&&items.length>1)return back(
 const originals=items.filter(x=>x.p.kind==='original');
 if(originals.some(x=>!(x.v.q>0)))return back('sold');
 if(originals.length){const s=await soldNow();if(originals.some(x=>s.has(x.p.h)))return back('sold')}
-const kinds=[...new Set(items.map(x=>x.p.kind))];if(kinds.some(k=>typeof SHIP[k]!=='number'))throw Error('shipping not set for '+kinds.join(', '));
+const kinds=[...new Set(items.map(x=>x.p.kind))];const groups=[...new Set(items.map(x=>group(x.p,x.v)))];if(groups.some(g=>typeof SHIP[g]!=='number'))throw Error('shipping not set for '+groups.join(', '));
 const base='https://'+(req.headers['x-forwarded-host']||req.headers.host);
 const b={mode:club?'subscription':'payment','shipping_address_collection[allowed_countries][0]':'US',allow_promotion_codes:'true',success_url:base+'/thanks?k='+kinds.join('-'),cancel_url:base+from+'?checkout=back','branding_settings[display_name]':'Lucinda Rae Art'};
 items.forEach(({p,v,q},i)=>{const k=`line_items[${i}]`;b[k+'[quantity]']=String(q);b[k+'[price_data][currency]']='usd';b[k+'[price_data][unit_amount]']=String(Math.round(v.p*100));if(club)b[k+'[price_data][recurring][interval]']='month';b[k+'[price_data][product_data][name]']=p.t+(v.t?' ('+v.t+')':'');b[k+'[price_data][product_data][images][0]']=pic(p.img[0].u,base);b[k+'[price_data][product_data][metadata][handle]']=p.h;if(p.printful)b[k+'[price_data][product_data][metadata][printful_sku]']=v.sku});
-if(club){if(SHIP.club>0)throw Error('club postage needs its own monthly price');b['subscription_data[metadata][show]']='art-club';b['custom_text[submit][message]']='Renews at $15 each month until you cancel.'}
-else{const cost=Math.max(...kinds.map(k=>SHIP[k]));b.customer_creation='always';b['shipping_options[0][shipping_rate_data][type]']='fixed_amount';b['shipping_options[0][shipping_rate_data][display_name]']=cost?'US shipping':'US shipping included';b['shipping_options[0][shipping_rate_data][fixed_amount][amount]']=String(Math.round(cost*100));b['shipping_options[0][shipping_rate_data][fixed_amount][currency]']='usd';
+if(club){b['subscription_data[metadata][show]']='art-club';b['custom_text[submit][message]']='Renews at $15 each month until you cancel.'}
+else{const cost=groups.reduce((a,g)=>a+SHIP[g],0);b.customer_creation='always';b['shipping_options[0][shipping_rate_data][type]']='fixed_amount';b['shipping_options[0][shipping_rate_data][display_name]']=cost?'US shipping':'US shipping included';b['shipping_options[0][shipping_rate_data][fixed_amount][amount]']=String(Math.round(cost*100));b['shipping_options[0][shipping_rate_data][fixed_amount][currency]']='usd';
 b['payment_intent_data[metadata][show]']='art';b['payment_intent_data[description]']='Thank you for collecting from Lucinda Rae Art! Questions? lucinda@hellolucinda.com';
 if(originals.length){b['payment_intent_data[metadata][originals]']=originals.map(x=>x.p.h).join(',');b.expires_at=String(Math.floor(Date.now()/1e3)+1860)}}
 b['metadata[show]']=club?'art-club':'art';items.map(x=>x.p.h+'|'+x.v.t+'|'+x.q).forEach((x,i)=>{if(i<30)b['metadata[item_'+(i+1)+']']=x.slice(0,490)});
