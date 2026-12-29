@@ -82,3 +82,4 @@ nav .car{width:10px;height:7px;margin-left:8px;vertical-align:3px;fill:none;stro
 .slides{cursor:pointer;-webkit-tap-highlight-color:transparent}.dots{pointer-events:none}.dots button{pointer-events:auto;cursor:pointer}
 /* Wild Hearts slide: whole painting shows, words sit below it on the floor */
 .mid-h{height:clamp(580px,46vw,840px)}.slide.low>img{object-position:50% 20%}.slide.low .w{align-self:end;margin:auto auto 0;padding-bottom:66px}.slide.low .in{gap:12px}.slide.low h2{font-size:clamp(36px,3.6vw,56px)}
+.slide.low.first>img{object-position:50% 12%}.slide.low.first h2{font-size:clamp(38px,4.6vw,68px)}
