@@ -79,3 +79,4 @@ nav .car{width:10px;height:7px;margin-left:8px;vertical-align:3px;fill:none;stro
 @media(max-width:680px){#pop .pw{grid-template-columns:1fr}#pop .pw>img{height:min(30vh,240px);min-height:0;object-position:60% 22%}#pop .pt{padding:26px 22px 14px}#pop .pw{position:relative}#pop .pt{position:static}#pop .px{background:#fbf7f3e6}#pop .pt>p{margin-bottom:18px}}
 @media(prefers-reduced-motion:reduce){#pop,#pop::backdrop{transition:none;transform:none}}
 .pay{display:flex;flex-wrap:wrap;gap:8px;margin:0;max-width:230px}.pay img{width:48px;height:auto;border-radius:4px;display:block}
+.slides{cursor:pointer;-webkit-tap-highlight-color:transparent}.dots{pointer-events:none}.dots button{pointer-events:auto;cursor:pointer}
