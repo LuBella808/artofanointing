@@ -46,8 +46,8 @@ footer{border-top:0}footer .cols{display:grid;grid-template-columns:repeat(4,min
 @media(max-width:820px){footer .cols{grid-template-columns:1fr 1fr}}@media(max-width:420px){footer .cols{grid-template-columns:1fr}}
 .hp{position:absolute;left:-9999px}.quote{background:#052827}.quote>img{opacity:0.031}.quote form input{background:#f7f3f0;color:#16191b;border-color:#f7f3f0;border-radius:0;max-width:260px}.quote form input::placeholder{color:#5d666a}
 
-/* slides: slow zoom out as each one appears */
-@media(prefers-reduced-motion:no-preference){.slide>img{transform:scale(1.14);transition:transform 0s linear 1.3s;will-change:transform}.slide.on>img{transform:scale(1);transition:transform 6.5s cubic-bezier(.16,.55,.3,1)}.slide{transition-duration:1.3s}}
+/* slides: a short zoom out as each one appears, then still */
+@media(prefers-reduced-motion:no-preference){.slide>img{transform:scale(1.1);transition:transform 0s linear 1.3s;will-change:transform}.slide.on>img{transform:scale(1);transition:transform 2.4s cubic-bezier(.26,.54,.32,1)}.slide{transition-duration:1.3s}}
 
 /* menu melts into the hero: no edge line, softer shade */
 .over header:not(.solid):not(:has(.mega:hover,.mega:focus-within,.menu[open])){border-bottom:0;padding-bottom:1px;background:none}.over header::before{content:"";position:absolute;inset:0 0 -46px;z-index:-1;background:linear-gradient(#0008,#0000);pointer-events:none;transition:opacity .3s}.over header:is(.solid,:has(.mega:hover,.mega:focus-within,.menu[open]))::before{opacity:0}
