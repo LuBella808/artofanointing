@@ -1,0 +1,6 @@
+// Talks to Stripe. The key lives only in Vercel's settings, never in this code.
+exports.stripe=async(path,body)=>{const key=process.env.STRIPE_SECRET_KEY;if(!key)throw Error('Stripe key missing');
+if(process.env.VERCEL_ENV!=='production'&&!/^(sk|rk)_test_/.test(key))throw Error('test site needs a Stripe test key');
+const r=await fetch('https://api.stripe.com/v1/'+path,{method:body?'POST':'GET',headers:{Authorization:'Bearer '+key,'Stripe-Version':'2025-09-30.clover',...(body?{'Content-Type':'application/x-www-form-urlencoded'}:{})},body:body?new URLSearchParams(body):undefined}),j=await r.json();if(!r.ok)throw Error('Stripe: '+(j.error?.message||r.status).replace(/[sr]k_\w+/g,'[key]'));return j};
+// Originals are one of a kind. A painting is sold once Stripe has a successful, unrefunded payment with its name on it.
+exports.soldNow=async()=>{const out=new Set();let page='';for(let n=0;n<10;n++){const j=await exports.stripe('payment_intents/search?limit=100&expand[]=data.latest_charge&query='+encodeURIComponent("status:'succeeded' AND -metadata['originals']:null")+(page?'&page='+encodeURIComponent(page):''));for(const p of j.data)if(!p.latest_charge?.refunded)for(const h of String(p.metadata.originals||'').split(','))if(h)out.add(h);if(!j.has_more)break;page=j.next_page}return out};

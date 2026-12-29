@@ -1,1 +1,24 @@
-{"framework":null,"buildCommand":"node build.js","installCommand":"true","outputDirectory":"dist","cleanUrls":true,"headers":[{"source":"/(.*)","headers":[{"key":"X-Robots-Tag","value":"noindex"}]}]}
+{
+ "framework": null,
+ "buildCommand": "node build.js",
+ "installCommand": "true",
+ "outputDirectory": "dist",
+ "cleanUrls": true,
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ],
+   "missing": [
+    {
+     "type": "host",
+     "value": "(www\\.)?lucindaraeart\\.com"
+    }
+   ]
+  }
+ ]
+}
